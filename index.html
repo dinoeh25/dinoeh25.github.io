@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>알짜 금융 계산기 | 실수령액·전세월세·프리랜서 3.3% 계산기</title>
+  <meta name="description" content="연봉·월급 실수령액, 전세 vs 월세 손익, 프리랜서 3.3% 원천징수와 5월 종합소득세 예상액까지 — 복잡한 생활 금융 계산을 회원가입 없이 무료로 바로 계산해 보세요.">
+  <meta name="keywords" content="실수령액 계산기, 연봉 계산기, 전세 월세 비교, 전월세 계산기, 프리랜서 3.3%, 원천징수 계산기, 종합소득세 계산기, 알짜 금융 계산기">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://dinoeh25.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="알짜 금융 계산기">
+  <meta property="og:title" content="알짜 금융 계산기 | 생활 금융 계산기 모음">
+  <meta property="og:description" content="실수령액·전세월세·프리랜서 3.3% 계산기를 무료로 바로 사용해 보세요.">
+  <meta property="og:url" content="https://dinoeh25.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="알짜 금융 계산기">
+  <meta name="twitter:description" content="실수령액·전세월세·프리랜서 3.3% 계산기를 무료로 바로 사용해 보세요.">
+
+  <!-- =====================================================================
+       [광고 설정 · Google AdSense]
+       애드센스 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 발급 ID로 바꾸세요.
+       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+       ===================================================================== -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "알짜 금융 계산기",
+        "url": "https://dinoeh25.github.io/",
+        "inLanguage": "ko-KR",
+        "description": "연봉·월급 실수령액, 전세 vs 월세 손익, 프리랜서 3.3% 원천징수·종합소득세 예상액을 계산하는 무료 생활 금융 계산기 모음",
+        "publisher": { "@type": "Organization", "name": "알짜 금융 계산기", "url": "https://dinoeh25.github.io/" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "알짜 금융 계산기 목록",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "2026~2027 연봉·월급 실수령액 계산기", "url": "https://dinoeh25.github.io/salary/" },
+          { "@type": "ListItem", "position": 2, "name": "전세 vs 월세·대출 이자 손익 비교 계산기", "url": "https://dinoeh25.github.io/jeonse-wolse/" },
+          { "@type": "ListItem", "position": 3, "name": "프리랜서 3.3%·부업 소득 계산기", "url": "https://dinoeh25.github.io/freelancer-tax/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f3f5fa; --card: #ffffff; --ink: #111827; --ink-2: #374151; --muted: #6b7280;
+      --line: #e5e7eb; --line-2: #d1d5db; --brand: #2563eb; --brand-dark: #1d4ed8;
+      --brand-soft: #eff6ff; --brand-softer: #f8fbff; --ok: #047857; --ok-soft: #ecfdf5;
+      --warn: #b45309; --warn-soft: #fffbeb; --plan: #6d28d9; --plan-soft: #f5f3ff;
+      --down: #c2410c; --down-soft: #fff7ed;
+      --radius: 18px; --shadow: 0 1px 2px rgba(17, 24, 39, .04), 0 8px 24px rgba(17, 24, 39, .06);
+      --num: "SF Mono", "Roboto Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6; font-size: 16px; word-break: keep-all;
+    }
+    a { color: var(--brand-dark); }
+    button { font: inherit; color: inherit; }
+    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+    .wrap-wide { max-width: 980px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; }
+    .brand { font-weight: 800; font-size: 1.02rem; text-decoration: none; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
+    .nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a { text-decoration: none; color: var(--ink-2); font-size: .86rem; font-weight: 600; padding: 6px 9px; border-radius: 9px; white-space: nowrap; }
+    .nav a:hover { background: var(--brand-soft); color: var(--brand-dark); }
+    .nav a[aria-current="page"] { background: var(--brand); color: #fff; }
+
+    .hero { padding: 30px 2px 8px; }
+    .hero h1 { margin: 0 0 8px; font-size: 1.82rem; line-height: 1.28; letter-spacing: -.02em; font-weight: 800; }
+    .hero p { margin: 0; color: var(--ink-2); font-size: .96rem; }
+    .hero .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; font-size: .76rem; font-weight: 700;
+      color: var(--brand-dark); background: var(--brand-soft); border: 1px solid #dbeafe;
+      padding: 4px 9px; border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 20px 18px; margin: 14px 0;
+    }
+    .section-title { margin: 0 0 4px; font-size: 1.22rem; letter-spacing: -.015em; font-weight: 800; }
+    .section-desc { margin: 0 0 14px; color: var(--muted); font-size: .88rem; }
+
+    .calc-grid { display: grid; gap: 14px; margin: 14px 0; }
+    @media (min-width: 760px) { .calc-grid { grid-template-columns: repeat(3, 1fr); } }
+    .calc-card {
+      display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 18px;
+      text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s, border-color .15s;
+    }
+    .calc-card:hover { border-color: #bfdbfe; transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37, 99, 235, .13); }
+    .calc-icon { font-size: 1.9rem; line-height: 1; }
+    .calc-card h2 { margin: 10px 0 6px; font-size: 1.1rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.35; }
+    .calc-card p { margin: 0 0 12px; font-size: .86rem; color: var(--ink-2); flex: 1; }
+    .calc-card .go { font-size: .88rem; font-weight: 800; color: var(--brand-dark); }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+    .tag {
+      display: inline-block; font-size: .68rem; font-weight: 700; line-height: 1.35;
+      padding: 2px 6px; border-radius: 6px; border: 1px solid transparent; white-space: nowrap;
+    }
+    .tag-ok { color: var(--ok); background: var(--ok-soft); border-color: #a7f3d0; }
+    .tag-plan { color: var(--plan); background: var(--plan-soft); border-color: #ddd6fe; }
+    .tag-brand { color: var(--brand-dark); background: var(--brand-soft); border-color: #dbeafe; }
+    .tag-warn { color: var(--warn); background: var(--warn-soft); border-color: #fde68a; }
+
+    ul.guide { margin: 6px 0 0; padding-left: 18px; font-size: .88rem; color: var(--ink-2); }
+    ul.guide li { margin: 8px 0; }
+    ul.guide li b { color: var(--ink); }
+
+    .ad-slot {
+      margin: 14px 0; min-height: 96px; display: flex; align-items: center; justify-content: center;
+      border: 1px dashed #cbd5e1; border-radius: 14px; background: #fff; color: #94a3b8;
+      font-size: .8rem; text-align: center; padding: 10px;
+    }
+
+    .callout {
+      margin-top: 14px; padding: 12px 14px; border-radius: 12px; font-size: .82rem;
+      background: var(--warn-soft); border: 1px solid #fde68a; color: #78350f;
+    }
+
+    .site-footer { padding: 22px 2px 44px; color: var(--muted); font-size: .78rem; line-height: 1.65; }
+    .site-footer strong { color: var(--ink-2); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+    .footer-links a { color: var(--ink-2); font-weight: 700; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .site-footer p { margin: 6px 0 0; }
+
+    @media (max-width: 420px) {
+      .hero h1 { font-size: 1.55rem; }
+      .card { padding: 18px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">💰 알짜 금융 계산기</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/" aria-current="page">홈</a>
+      <a href="/salary/">실수령액</a>
+      <a href="/jeonse-wolse/">전월세</a>
+      <a href="/freelancer-tax/">3.3% 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap wrap-wide" id="top">
+
+  <section class="hero">
+    <h1>알짜 금융 계산기</h1>
+    <p>연봉 실수령액부터 전세·월세 비교, 프리랜서 3.3% 원천징수까지 — 복잡한 생활 금융 계산을 <strong>회원가입 없이 무료로</strong> 바로 계산해 보세요.</p>
+    <div class="badges">
+      <span class="badge">✔ 100% 무료 · 로그인 없음</span>
+      <span class="badge">✔ 입력값은 기기 안에서만 계산</span>
+      <span class="badge">✔ 기준일 2026. 12. 16.</span>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       [광고 자리] 메인 상단 배너
+       · Google AdSense: <head>의 adsbygoogle 스크립트 주석을 먼저 해제한 뒤,
+         아래 주석을 풀고 data-ad-client / data-ad-slot 값을 발급값으로 바꿉니다.
+       · 광고 코드를 넣으면 .ad-placeholder 문구는 지워 주세요.
+       ===================================================================== -->
+  <div class="ad-slot" id="ad-top" aria-label="광고 영역">
+    <!--
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="0000000000"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    <span class="ad-placeholder">광고 자리 · 메인 상단 배너</span>
+  </div>
+
+  <!-- ================================ 계산기 카드 ================================ -->
+  <section aria-labelledby="tools-title">
+    <h2 class="section-title" id="tools-title">생활 금융 계산기 3종</h2>
+    <p class="section-desc">필요한 계산기를 눌러 바로 시작하세요. 모든 결과는 참고용 추정치입니다.</p>
+
+    <div class="calc-grid">
+      <a class="calc-card" href="/salary/">
+        <span class="calc-icon" aria-hidden="true">💵</span>
+        <h2>2026~2027<br>연봉·월급 실수령액 계산기</h2>
+        <p>국민연금·건강보험·장기요양·고용보험과 근로소득세·지방소득세를 뺀 월 예상 실수령액을 계산합니다. 2026년과 2027년 차이도 바로 비교해 보세요.</p>
+        <div class="tags">
+          <span class="tag tag-ok">2026 세법 반영</span>
+          <span class="tag tag-plan">2027 인상분 비교</span>
+        </div>
+        <span class="go">실수령액 계산하기 →</span>
+      </a>
+
+      <a class="calc-card" href="/jeonse-wolse/">
+        <span class="calc-icon" aria-hidden="true">🏠</span>
+        <h2>전세 vs 월세<br>손익 비교 계산기</h2>
+        <p>전세대출 이자와 자기자본 예금 기회비용, 월세와 보증금 대출이자를 비교해 월 실질 주거비와 연간 차이를 알려드립니다.</p>
+        <div class="tags">
+          <span class="tag tag-brand">대출이자 반영</span>
+          <span class="tag tag-brand">기회비용 반영</span>
+        </div>
+        <span class="go">전월세 비교 계산하기 →</span>
+      </a>
+
+      <a class="calc-card" href="/freelancer-tax/">
+        <span class="calc-icon" aria-hidden="true">🧾</span>
+        <h2>프리랜서 3.3%<br>부업 소득 계산기</h2>
+        <p>세전 계약금액에서 3.3% 원천징수를 뗀 실수령액을 계산하고, 실수령액에서 세전 금액을 역산합니다. 5월 종합소득세 예상 정산도 참고해 보세요.</p>
+        <div class="tags">
+          <span class="tag tag-warn">세전 ↔ 실수령</span>
+          <span class="tag tag-warn">종합소득세 참고</span>
+        </div>
+        <span class="go">3.3% 계산하기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================================ 이용 안내 ================================ -->
+  <section class="card" aria-labelledby="guide-title">
+    <h2 class="section-title" id="guide-title">이용 안내</h2>
+    <p class="section-desc">처음 이용하시기 전에 아래 내용을 확인해 주세요.</p>
+    <ul class="guide">
+      <li><b>무료 · 회원가입 없음</b> — 모든 계산기는 로그인이나 앱 설치 없이 웹에서 바로 사용할 수 있습니다.</li>
+      <li><b>입력값은 기기 안에서만 계산</b> — 입력한 금액과 조건은 서버로 전송·저장되지 않고 브라우저 안에서만 계산됩니다.</li>
+      <li><b>참고용 추정치</b> — 계산 결과는 공개된 법령·고시·보도자료를 바탕으로 한 참고용 추정치이며, 법적·세무적·금융 자문이 아닙니다. 실제 금액은 급여명세서, 대출 약정서, 세무서·홈택스 고지 등을 확인하세요.</li>
+      <li><b>기준 시점</b> — 2026년 12월 16일 기준의 제도와 요율을 반영했습니다. 이후 법령·요율·금리가 바뀌면 내용이 달라질 수 있습니다.</li>
+      <li><b>공식·출처 확인</b> — 각 계산기의 계산 공식, 적용 기준과 출처는 계산기 페이지 하단과 <a href="/about.html">사이트 소개</a>에서 확인할 수 있습니다.</li>
+    </ul>
+    <div class="callout"><b>안내</b> — 이 사이트는 광고(Google AdSense 등)를 통해 운영될 수 있으며, 광고 게재를 위해 쿠키가 사용될 수 있습니다. 자세한 내용은 <a href="/privacy.html">개인정보처리방침</a>을 참고하세요.</div>
+  </section>
+
+  <div class="ad-slot" id="ad-bottom" aria-label="광고 영역">
+    <span class="ad-placeholder">광고 자리 · 콘텐츠 하단</span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/about.html">사이트 소개</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="mailto:dinoeh25@gmail.com">문의</a>
+      <a href="/salary/">실수령액 계산기</a>
+      <a href="/jeonse-wolse/">전월세 계산기</a>
+      <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+    </div>
+    <p><strong>면책 안내</strong> — 알짜 금융 계산기의 모든 결과는 공개된 법령·고시 등을 바탕으로 한 참고용 추정치이며 법적·세무적 효력이 없습니다. 실제 세액·금액은 관련 기관의 공식 고지와 전문가 상담을 확인하세요.</p>
+    <p>© 2026 알짜 금융 계산기 · <a href="#top">맨 위로 ↑</a></p>
+  </footer>
+</main>
+
+</body>
+</html>
