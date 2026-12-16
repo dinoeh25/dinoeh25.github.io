@@ -694,7 +694,7 @@ var JW = (function () {
   function fmtNum(n) { return Math.round(Number(n) || 0).toLocaleString('ko-KR'); }
   function fmtWon(n) { return fmtNum(n) + '원'; }
   function trim0(s) { return String(s).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''); }
-  function fmtPct(x) { return trim0((Math.round(x * 100) / 100).toFixed(2)) + '%'; }
+  function fmtPct(x) { return trim0((Math.round(x * 100 + 1e-7) / 100).toFixed(2)) + '%'; }
 
   var state = {
     jDeposit: 300000000, jOwn: 100000000, jRate: 4.5, jMaint: 100000,
