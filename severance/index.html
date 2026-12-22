@@ -1,1 +1,954 @@
-placeholder
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>퇴직금 계산기 2026 | 평균임금·통상임금·퇴직소득세 간이 추정</title>
+  <meta name="description" content="입사일·퇴사일과 최근 3개월 급여, 상여금·연차수당(3/12)으로 1일 평균임금과 법정 퇴직금(평균임금×30일×재직일수÷365)을 계산합니다. 통상임금 하한(근로기준법 제2조)과 퇴직소득세·지방소득세도 간이 추정해 보세요.">
+  <meta name="keywords" content="퇴직금 계산기, 퇴직금 계산, 평균임금, 통상임금, 퇴직소득세 계산기, 상여금 3/12, 연차수당 3/12, 법정퇴직금, 근로기준법 제2조, 2026 퇴직금">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://dinoeh25.github.io/severance/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="알짜 금융 계산기">
+  <meta property="og:title" content="퇴직금 계산기 | 평균임금·통상임금·퇴직소득세 간이 추정">
+  <meta property="og:description" content="최근 3개월 급여와 상여금·연차수당으로 법정 퇴직금을 계산하고, 통상임금 하한과 퇴직소득세를 간이 추정해 보세요.">
+  <meta property="og:url" content="https://dinoeh25.github.io/severance/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="퇴직금 계산기 | 평균임금·통상임금·퇴직소득세">
+  <meta name="twitter:description" content="법정 퇴직금 계산과 통상임금 하한, 퇴직소득세 간이 추정.">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3778130581679307" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-3778130581679307">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5PMNTBXB5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5PMNTBXB5');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "퇴직금 계산기 (퇴직소득세 간이 추정)",
+        "url": "https://dinoeh25.github.io/severance/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ko-KR",
+        "description": "입사일·퇴사일과 최근 3개월 급여, 상여금·연차수당으로 평균임금과 법정 퇴직금을 계산하고, 통상임금 하한과 퇴직소득세를 간이 추정하는 계산기",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "퇴직금은 어떻게 계산되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "법정 퇴직금은 1일 평균임금 × 30일 × 재직일수 ÷ 365로 계산합니다. 1일 평균임금은 퇴직 전 3개월 동안 지급된 임금총액을 그 기간의 총일수로 나눈 금액이며, 정기상여금과 연차수당은 각각 3/12을 더합니다. 이렇게 나온 평균임금이 1일 통상임금보다 적으면 통상임금을 평균임금으로 봅니다(근로기준법 제2조)."}
+          },
+          {
+            "@type": "Question",
+            "name": "1년 미만으로 일한 경우에도 퇴직금을 받을 수 있나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "근로자퇴직급여 보장법 제4조·제8조에 따라 4주간을 평균해 1주간의 소정근로시간이 15시간 이상이고 계속근로기간이 1년 이상인 근로자에게 사용자는 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 퇴직금으로 지급해야 합니다. 1년 미만은 법정 퇴직금 지급 대상이 아니지만, 취업규칙이나 근로계약에서 정했다면 지급받을 수 있습니다."}
+          },
+          {
+            "@type": "Question",
+            "name": "상여금과 연차수당도 퇴직금에 포함되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "취업규칙·단체협약·근로계약 등에 따라 정기적으로 지급되는 상여금은 퇴직 전 12개월 동안 지급받은 전액을 3/12로 나눈 금액을 평균임금 산정에 포함합니다. 퇴직 전년도에 발생한 연차유급휴가 중 미사용한 일수에 대한 연차수당도 3/12을 포함합니다. 다만 퇴직으로 인해 비로소 발생한 퇴직연도의 연차수당은 포함하지 않는 것이 고용노동부 행정해석입니다."}
+          },
+          {
+            "@type": "Question",
+            "name": "퇴직소득세는 얼마나 떼나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "퇴직급여에서 근속연수공제를 빼고 근속연수로 나눈 뒤 12를 곱한 환산급여에서 환산급여공제를 뺀 과세표준에 기본세율(6~45%)을 적용해 환산산출세액을 구한 다음, 다시 12로 나누고 근속연수를 곱해 산출세액을 계산합니다(소득세법 제48조·제55조). 여기에 지방소득세 10%가 더해집니다. 이 계산기의 퇴직소득세는 비과세·중간정산·퇴직연금 과세이연 등을 반영하지 않은 간이 추정입니다."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f3f5fa; --card: #ffffff; --ink: #111827; --ink-2: #374151; --muted: #6b7280;
+      --line: #e5e7eb; --line-2: #d1d5db; --brand: #2563eb; --brand-dark: #1d4ed8;
+      --brand-soft: #eff6ff; --brand-softer: #f8fbff; --ok: #047857; --ok-soft: #ecfdf5;
+      --warn: #b45309; --warn-soft: #fffbeb; --plan: #6d28d9; --plan-soft: #f5f3ff;
+      --down: #c2410c; --down-soft: #fff7ed;
+      --radius: 18px; --shadow: 0 1px 2px rgba(17, 24, 39, .04), 0 8px 24px rgba(17, 24, 39, .06);
+      --num: "SF Mono", "Roboto Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6; font-size: 16px; word-break: keep-all;
+    }
+    a { color: var(--brand-dark); }
+    button { font: inherit; color: inherit; }
+    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; }
+    .brand { font-weight: 800; font-size: 1.02rem; text-decoration: none; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
+    .nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a { text-decoration: none; color: var(--ink-2); font-size: .86rem; font-weight: 600; padding: 6px 9px; border-radius: 9px; white-space: nowrap; }
+    .nav a:hover { background: var(--brand-soft); color: var(--brand-dark); }
+    .nav a[aria-current="page"] { background: var(--brand); color: #fff; }
+    .page-jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .page-jump a { font-size: .8rem; font-weight: 700; color: var(--ink-2); text-decoration: none; border: 1px solid var(--line-2); background: #fff; padding: 5px 10px; border-radius: 999px; }
+    .page-jump a:hover { border-color: var(--brand); color: var(--brand-dark); }
+
+    .hero { padding: 26px 2px 10px; }
+    .hero h1 { margin: 0 0 8px; font-size: 1.62rem; line-height: 1.3; letter-spacing: -.02em; font-weight: 800; }
+    .hero p { margin: 0; color: var(--ink-2); font-size: .95rem; }
+    .hero .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; font-size: .76rem; font-weight: 700;
+      color: var(--brand-dark); background: var(--brand-soft); border: 1px solid #dbeafe;
+      padding: 4px 9px; border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 20px 18px; margin: 14px 0;
+    }
+    .section-title { margin: 0 0 4px; font-size: 1.22rem; letter-spacing: -.015em; font-weight: 800; }
+    .section-desc { margin: 0 0 16px; color: var(--muted); font-size: .88rem; }
+    h3.sub-title { font-size: 1rem; margin: 24px 0 10px; letter-spacing: -.01em; padding-bottom: 6px; border-bottom: 1.5px solid var(--line); }
+
+    .ad-slot {
+      margin: 14px 0; min-height: 96px; display: flex; align-items: center; justify-content: center;
+      border: 1px dashed #cbd5e1; border-radius: 14px; background: #fff; color: #94a3b8;
+      font-size: .8rem; text-align: center; padding: 10px;
+    }
+
+    .row2 { display: grid; gap: 12px; }
+    @media (min-width: 620px) { .row2 { grid-template-columns: 1fr 1fr; } }
+
+    .field { margin-top: 14px; }
+    .label { display: block; font-size: .86rem; font-weight: 700; color: var(--ink-2); margin-bottom: 7px; }
+    .amount-wrap { position: relative; display: flex; align-items: center; }
+    .amount-wrap input {
+      width: 100%; border: 1.5px solid var(--line-2); border-radius: 12px;
+      padding: 14px 40px 14px 15px; font-size: 1.12rem; font-weight: 700;
+      font-variant-numeric: tabular-nums; color: var(--ink); background: #fff;
+      transition: border-color .15s, box-shadow .15s; -moz-appearance: textfield;
+    }
+    .amount-wrap input[type="date"] { padding: 13px 12px; font-size: 1rem; }
+    .amount-wrap input[type="number"] { padding: 13px 46px 13px 15px; }
+    .amount-wrap input::-webkit-outer-spin-button, .amount-wrap input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .amount-wrap input:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px rgba(37, 99, 235, .15); }
+    .amount-wrap .unit { position: absolute; right: 14px; color: var(--muted); font-weight: 700; font-size: .95rem; pointer-events: none; }
+    .hint { margin: 6px 0 0; font-size: .8rem; color: var(--muted); }
+    .hint b { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+    .result {
+      margin-top: 20px; padding: 20px 16px 16px;
+      background: linear-gradient(180deg, #f5f9ff 0%, #ffffff 100%);
+      border: 1px solid #dbeafe; border-radius: 16px;
+    }
+    .result.is-zero { background: linear-gradient(180deg, #fff7ed 0%, #ffffff 100%); border-color: #fed7aa; }
+    .result-label { font-size: .86rem; font-weight: 700; color: var(--brand-dark); }
+    .result.is-zero .result-label { color: var(--down); }
+    .result-big {
+      font-size: 2.25rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.15;
+      font-variant-numeric: tabular-nums; margin: 4px 0 2px; color: var(--ink); overflow-wrap: anywhere;
+    }
+    .result-big small { font-size: 1.05rem; font-weight: 700; margin-left: 3px; color: var(--ink-2); }
+    .result-sub { font-size: .86rem; color: var(--ink-2); }
+    .result-sub b { font-variant-numeric: tabular-nums; }
+    .result-badge {
+      display: inline-block; margin-top: 8px; font-size: .76rem; font-weight: 800;
+      padding: 3px 9px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-dark); border: 1px solid #dbeafe;
+    }
+    .result-badge.is-ordinary { background: var(--plan-soft); color: var(--plan); border-color: #ddd6fe; }
+    .result-badge.is-zero { background: var(--down-soft); color: var(--down); border-color: #fed7aa; }
+
+    table.breakdown { width: 100%; border-collapse: collapse; margin-top: 14px; }
+    .breakdown th, .breakdown td { padding: 10px 4px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .breakdown tbody th { font-weight: 700; font-size: .88rem; }
+    .breakdown .basis-line { display: block; font-weight: 500; font-size: .74rem; color: var(--muted); margin-top: 2px; }
+    .breakdown td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; font-size: .93rem; }
+    .breakdown tfoot th, .breakdown tfoot td { border-bottom: 0; border-top: 2px solid var(--line-2); font-weight: 800; padding-top: 12px; }
+    .breakdown tfoot td.num { color: var(--brand-dark); font-size: 1.02rem; }
+    .breakdown tr.is-total th, .breakdown tr.is-total td { font-weight: 800; }
+
+    .tax-box {
+      margin-top: 18px; padding: 16px 14px 8px; border-radius: 14px; border: 1.5px solid var(--line); background: #f9fafb;
+    }
+    .tax-box h3 { margin: 0 0 2px; font-size: 1rem; font-weight: 800; }
+    .tax-box .tax-desc { margin: 0 0 4px; font-size: .8rem; color: var(--muted); }
+    .tax-summary { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; margin: 10px 0 2px; }
+    .tax-summary .ts-label { font-size: .8rem; font-weight: 700; color: var(--muted); }
+    .tax-summary .ts-main { font-size: 1.3rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); }
+    .tax-summary .ts-net { font-size: .9rem; font-weight: 700; color: var(--ok); font-variant-numeric: tabular-nums; }
+
+    table.matrix { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .82rem; }
+    table.matrix th, table.matrix td { border: 1px solid var(--line); padding: 8px 6px; text-align: center; font-variant-numeric: tabular-nums; }
+    table.matrix thead th { background: #f3f6fb; font-weight: 800; color: var(--ink-2); }
+    table.matrix tbody th { background: #f9fafb; font-weight: 700; text-align: left; padding-left: 10px; }
+    table.matrix tr.is-current td, table.matrix tr.is-current th { background: #eff6ff; color: var(--brand-dark); font-weight: 800; }
+    .matrix-scroll { overflow-x: auto; }
+
+    .result-note { margin-top: 12px; font-size: .76rem; color: var(--muted); line-height: 1.6; }
+    .result-note strong { color: var(--ink-2); }
+
+    .formula-box { background: var(--brand-softer); border: 1px solid #dbeafe; border-radius: 12px; padding: 12px 14px; margin-top: 10px; font-size: .86rem; color: var(--ink-2); overflow-x: auto; }
+    .formula-box .fx { display: block; font-family: var(--num); font-size: .8rem; font-weight: 700; color: var(--brand-dark); margin: 3px 0; white-space: nowrap; }
+    .formula-box b { color: var(--ink); }
+    .formula-box p { margin: 6px 0 0; }
+
+    ul.rules { margin: 10px 0 0; padding-left: 18px; font-size: .86rem; color: var(--ink-2); }
+    ul.rules li { margin: 7px 0; }
+    ul.rules li b { color: var(--ink); }
+    ol.sources { margin: 8px 0 0; padding-left: 20px; font-size: .82rem; color: var(--ink-2); }
+    ol.sources li { margin: 6px 0; overflow-wrap: anywhere; }
+    .basis-meta { margin: 0 0 12px; font-size: .82rem; color: var(--muted); }
+
+    .callout {
+      margin-top: 14px; padding: 12px 14px; border-radius: 12px; font-size: .82rem;
+      background: var(--warn-soft); border: 1px solid #fde68a; color: #78350f;
+    }
+    .callout b { font-weight: 800; }
+
+    .faq-item { border: 1px solid var(--line); border-radius: 12px; margin-top: 10px; background: #fff; overflow: hidden; }
+    .faq-item summary {
+      list-style: none; cursor: pointer; padding: 14px 44px 14px 14px; font-weight: 700; font-size: .93rem;
+      position: relative; -webkit-tap-highlight-color: transparent;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+"; position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+      font-size: 1.25rem; font-weight: 500; color: var(--brand); line-height: 1; transition: transform .15s;
+    }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item[open] summary { color: var(--brand-dark); }
+    .faq-item summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+    .faq-body { padding: 0 14px 14px; font-size: .87rem; color: var(--ink-2); border-top: 1px solid var(--line); }
+    .faq-body p { margin: 10px 0 0; }
+
+    .site-footer { padding: 22px 2px 44px; color: var(--muted); font-size: .78rem; line-height: 1.65; }
+    .site-footer strong { color: var(--ink-2); }
+    .site-footer a { color: var(--muted); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+    .footer-links a { color: var(--ink-2); font-weight: 700; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .site-footer p { margin: 6px 0 0; }
+
+    @media (max-width: 420px) {
+      .hero h1 { font-size: 1.42rem; }
+      .result-big { font-size: 1.9rem; }
+      .card { padding: 18px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">💰 알짜 금융 계산기</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/">홈</a>
+      <a href="/salary/">실수령액</a>
+      <a href="/jeonse-wolse/">전월세</a>
+      <a href="/freelancer-tax/">3.3% 계산기</a>
+      <a href="/severance/" aria-current="page">퇴직금</a>
+      <a href="/unemployment/">실업급여</a>
+      <a href="/blog/">블로그</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero">
+    <h1>퇴직금 계산기</h1>
+    <p>입사일·퇴사일과 최근 3개월 급여로 <strong>법정 퇴직금</strong>을 계산합니다. 정기상여금·연차수당은 <strong>3/12</strong>로 반영하고, 평균임금이 통상임금보다 적으면 <strong>통상임금</strong>을 기준으로 삼으며, <strong>퇴직소득세</strong>도 간이로 추정해 보여 드립니다.</p>
+    <div class="badges">
+      <span class="badge">✔ 근로기준법 제2조 · 근로자퇴직급여 보장법 제8조</span>
+      <span class="badge">✔ 상여금·연차수당 3/12 반영</span>
+      <span class="badge">✔ 기준일 2026. 12. 22.</span>
+    </div>
+    <div class="page-jump">
+      <a href="#calculator">계산기</a>
+      <a href="#formula">계산 공식</a>
+      <a href="#example">계산 예시</a>
+      <a href="#basis">적용 기준</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </section>
+
+  <div class="ad-slot" id="ad-top" aria-label="광고 영역">
+    <!--
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="0000000000"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    <span class="ad-placeholder">광고 자리 · 본문 상단 배너</span>
+  </div>
+
+  <!-- ================================ 계산기 ================================ -->
+  <section class="card" id="calculator" aria-labelledby="calc-title">
+    <h2 class="section-title" id="calc-title">법정 퇴직금 계산기</h2>
+    <p class="section-desc">금액은 모두 <strong>세전</strong> 기준이며 원 단위로 입력하세요. 퇴사일은 <strong>마지막으로 근무한 날</strong>을 입력합니다.</p>
+
+    <noscript><p class="callout">이 계산기는 JavaScript가 켜져 있어야 동작합니다. 아래 ‘계산 공식’과 FAQ는 JavaScript 없이도 볼 수 있습니다.</p></noscript>
+
+    <div class="row2">
+      <div class="field">
+        <label class="label" for="joinDate">입사일</label>
+        <div class="amount-wrap">
+          <input id="joinDate" type="date" value="2022-01-01">
+        </div>
+      </div>
+      <div class="field">
+        <label class="label" for="leaveDate">퇴사일 (마지막 근무일)</label>
+        <div class="amount-wrap">
+          <input id="leaveDate" type="date" value="2026-12-21">
+        </div>
+        <p class="hint">입사일부터 퇴사일까지 모두 포함해 재직일수를 계산합니다.</p>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="label" for="wage3m">최근 3개월 임금 총액 (기본급 + 수당 등, 세전)</label>
+      <div class="amount-wrap">
+        <input id="wage3m" type="text" inputmode="numeric" autocomplete="off" value="9,000,000">
+        <span class="unit">원</span>
+      </div>
+      <p class="hint">퇴직 전 3개월 동안 지급된 임금 총액입니다. <b>상여금·연차수당은 아래에 따로</b> 입력하세요.</p>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <label class="label" for="periodDays">최근 3개월 총일수</label>
+        <div class="amount-wrap">
+          <input id="periodDays" type="number" inputmode="numeric" min="1" max="366" step="1" value="92">
+          <span class="unit">일</span>
+        </div>
+        <p class="hint">달력상 날짜 수로 보통 <b>89~92일</b>입니다.</p>
+      </div>
+      <div class="field">
+        <label class="label" for="monthlyOrdinary">월 통상임금 (기본급 등, 세전)</label>
+        <div class="amount-wrap">
+          <input id="monthlyOrdinary" type="text" inputmode="numeric" autocomplete="off" value="3,000,000">
+          <span class="unit">원</span>
+        </div>
+        <p class="hint">주 40시간 기준 <b>월 209시간</b>으로 1일 통상임금을 환산합니다.</p>
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <label class="label" for="annualBonus">최근 1년 정기상여금 총액</label>
+        <div class="amount-wrap">
+          <input id="annualBonus" type="text" inputmode="numeric" autocomplete="off" value="2,000,000">
+          <span class="unit">원</span>
+        </div>
+        <p class="hint">연간 지급 총액 × <b>3/12</b>을 평균임금에 더합니다.</p>
+      </div>
+      <div class="field">
+        <label class="label" for="annualLeave">연차수당 (연간)</label>
+        <div class="amount-wrap">
+          <input id="annualLeave" type="text" inputmode="numeric" autocomplete="off" value="600,000">
+          <span class="unit">원</span>
+        </div>
+        <p class="hint">퇴직 전년도에 발생한 미사용 연차수당 × <b>3/12</b>을 더합니다.</p>
+      </div>
+    </div>
+
+    <div class="result" id="resultBox" role="status" aria-live="polite">
+      <span class="result-label">예상 퇴직금 (세전)</span>
+      <div class="result-big"><span id="rSeverance">0</span><small>원</small></div>
+      <div class="result-sub">재직일수 <b id="rDays">0일</b> · 적용 1일 임금 <b id="rAppliedDaily">0원</b></div>
+      <div class="result-badge" id="rBasisBadge">평균임금 적용</div>
+      <p class="result-note" id="rEligibleNote"></p>
+
+      <table class="breakdown" aria-label="퇴직금 계산 내역">
+        <tbody>
+          <tr><th>최근 3개월 임금 총액 <span class="basis-line">기본급·수당 등 입력값</span></th><td class="num" id="rWage3m">0원</td></tr>
+          <tr><th>정기상여금 가산 <span class="basis-line">최근 1년 상여금 × 3/12</span></th><td class="num" id="rBonusAdded">0원</td></tr>
+          <tr><th>연차수당 가산 <span class="basis-line">연차수당 × 3/12</span></th><td class="num" id="rLeaveAdded">0원</td></tr>
+          <tr><th>평균임금 산정 임금총액 <span class="basis-line">세 항목의 합계</span></th><td class="num" id="rTotalWage">0원</td></tr>
+          <tr><th>1일 평균임금 <span class="basis-line" id="rAvgFormula">임금총액 ÷ 최근 3개월 총일수</span></th><td class="num" id="rAvgDaily">0원</td></tr>
+          <tr><th>1일 통상임금 <span class="basis-line">월 통상임금 ÷ 209 × 8</span></th><td class="num" id="rOrdinaryDaily">0원</td></tr>
+          <tr><th>적용 1일 임금 <span class="basis-line" id="rAppliedBasis">평균임금과 통상임금 중 큰 금액</span></th><td class="num" id="rAppliedDaily2">0원</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th>법정 퇴직금 <span class="basis-line" id="rSevFormula">적용 1일 임금 × 30일 × 재직일수 ÷ 365</span></th><td class="num" id="rSeverance2">0원</td></tr>
+        </tfoot>
+      </table>
+
+      <div class="tax-box" aria-label="퇴직소득세 간이 추정">
+        <h3>퇴직소득세 간이 추정</h3>
+        <p class="tax-desc">비과세 소득·중간정산·퇴직연금 과세이연·세액공제 등을 반영하지 않은 참고용 추정입니다.</p>
+        <div class="tax-summary">
+          <span class="ts-label">예상 세금 합계</span>
+          <span class="ts-main" id="rTotalTax">0원</span>
+          <span class="ts-net" id="rNetSeverance">세후 0원</span>
+        </div>
+        <table class="breakdown" aria-label="퇴직소득세 계산 내역">
+          <tbody>
+            <tr><th>근속연수 <span class="basis-line">1개월 미만 1개월, 1년 미만 1년으로 계산</span></th><td class="num" id="rTaxYears">0년</td></tr>
+            <tr><th>퇴직소득금액 <span class="basis-line">퇴직금 전액을 과세대상으로 단순 적용</span></th><td class="num" id="rRetIncome">0원</td></tr>
+            <tr><th>근속연수공제 <span class="basis-line" id="rServiceDedBasis">소득세법 제48조 제1항 제1호</span></th><td class="num" id="rServiceDed">0원</td></tr>
+            <tr><th>환산급여 <span class="basis-line">(퇴직소득금액 − 근속연수공제) ÷ 근속연수 × 12</span></th><td class="num" id="rConvertedWage">0원</td></tr>
+            <tr><th>환산급여공제 <span class="basis-line">환산급여 구간별 공제율 35~100%</span></th><td class="num" id="rConvertedDed">0원</td></tr>
+            <tr><th>퇴직소득 과세표준 <span class="basis-line">환산급여 − 환산급여공제</span></th><td class="num" id="rTaxBase">0원</td></tr>
+            <tr><th>환산산출세액 <span class="basis-line" id="rConvertedTaxBasis">과세표준 × 기본세율(6~45%)</span></th><td class="num" id="rConvertedTax">0원</td></tr>
+            <tr><th>퇴직소득 산출세액 <span class="basis-line">환산산출세액 ÷ 12 × 근속연수 (10원 미만 절사)</span></th><td class="num" id="rIncomeTax">0원</td></tr>
+            <tr><th>지방소득세 <span class="basis-line">산출세액 × 10%, 10원 미만 절사</span></th><td class="num" id="rLocalTax">0원</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th>예상 세금 합계 (소득세 + 지방소득세)</th><td class="num" id="rTotalTax2">0원</td></tr>
+            <tr><th>세후 예상 퇴직금</th><td class="num" id="rNetSeverance2">0원</td></tr>
+          </tfoot>
+        </table>
+        <p class="result-note" id="rTaxNote"></p>
+      </div>
+    </div>
+
+    <div class="callout"><b>참고</b> — 법정 퇴직금은 계속근로기간 1년 이상, 4주 평균 주 15시간 이상 근로자에게 적용됩니다. 회사 취업규칙·단체협약·근로계약에서 더 많이 지급하도록 정했다면 그 기준이 우선하며, 실제 지급액은 급여대장·원천징수영수증으로 확인하세요.</div>
+  </section>
+
+  <!-- ================================ 계산 공식 ================================ -->
+  <section class="card" id="formula" aria-labelledby="formula-title">
+    <h2 class="section-title" id="formula-title">계산 공식</h2>
+    <p class="section-desc">근로기준법·근로자퇴직급여 보장법·소득세법에 따른 공식입니다.</p>
+
+    <div class="formula-box">
+      <b>① 1일 평균임금</b>
+      <span class="fx">임금총액 = 최근 3개월 임금 + (최근 1년 정기상여금 × 3/12) + (연차수당 × 3/12)</span>
+      <span class="fx">1일 평균임금 = 임금총액 ÷ 최근 3개월 총일수(89~92일)</span>
+      <p>근로기준법 제2조 제1항 제6호는 평균임금을 “산정하여야 할 사유가 발생한 날 이전 3개월 동안에 그 근로자에게 지급된 임금의 총액을 그 기간의 총일수로 나눈 금액”으로 정합니다. 고용노동부 행정해석에 따라 정기상여금은 퇴직 전 12개월 지급액의 3/12, 퇴직 전년도에 발생한 미사용 연차수당은 3/12을 산입합니다.</p>
+    </div>
+
+    <div class="formula-box">
+      <b>② 통상임금 하한</b>
+      <span class="fx">1일 통상임금 = 월 통상임금 ÷ 209시간 × 8시간 (주 40시간 기준)</span>
+      <span class="fx">적용 1일 임금 = max(1일 평균임금, 1일 통상임금)</span>
+      <p>근로기준법 제2조 제1항 제6호 단서는 평균임금이 그 근로자의 통상임금보다 적으면 통상임금을 평균임금으로 본다고 정합니다. 교대근무·단시간 근로자는 월 소정근로시간이 달라 통상임금이 다를 수 있으니 실제 임금명세서를 확인하세요.</p>
+    </div>
+
+    <div class="formula-box">
+      <b>③ 법정 퇴직금</b>
+      <span class="fx">퇴직금 = 적용 1일 임금 × 30일 × 재직일수 ÷ 365</span>
+      <span class="fx">재직일수 = 퇴사일 − 입사일 + 1 (입사일·퇴사일 모두 포함)</span>
+      <p>근로자퇴직급여 보장법 제8조에 따라 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 지급합니다. 재직일수가 365일 미만이면 이 계산기는 법정 퇴직금을 0원으로 표시합니다.</p>
+    </div>
+
+    <div class="formula-box">
+      <b>④ 퇴직소득세 간이 추정 (연분연승)</b>
+      <span class="fx">근속연수공제 = 구간별 공제 (5년 이하 100만 원×연수, 10년 이하 500만+200만×(연수−5), …)</span>
+      <span class="fx">환산급여 = (퇴직소득금액 − 근속연수공제) ÷ 근속연수 × 12</span>
+      <span class="fx">과세표준 = 환산급여 − 환산급여공제</span>
+      <span class="fx">산출세액 = (과세표준 × 기본세율 − 누진공제) ÷ 12 × 근속연수</span>
+      <span class="fx">지방소득세 = floor10(산출세액 × 10%)</span>
+      <p>소득세법 제48조(퇴직소득공제)와 제55조 제2항(퇴직소득 세율)의 구조를 따랐습니다. 기본세율은 1,400만 원 이하 6%, 5,000만 원 이하 15%(누진공제 126만 원), 8,800만 원 이하 24%(576만 원), 1억 5,000만 원 이하 35%(1,544만 원), 3억 원 이하 38%(1,994만 원), 5억 원 이하 40%(2,594만 원), 10억 원 이하 42%(3,594만 원), 10억 원 초과 45%(6,594만 원)입니다. 근속연수는 1개월 미만을 1개월로, 1년 미만의 기간은 1년으로 봅니다(소득세법 제48조 제1항).</p>
+    </div>
+  </section>
+
+  <!-- ================================ 예시 ================================ -->
+  <section class="card" id="example" aria-labelledby="example-title">
+    <h2 class="section-title" id="example-title">계산 예시</h2>
+    <p class="section-desc">고용노동부 퇴직금 계산기 예제와 같은 조건으로 확인해 보세요.</p>
+
+    <h3 class="sub-title">예시 · 2017년 9월 15일 퇴사 (입사 2014-10-02, 재직 1,080일)</h3>
+    <ul class="rules">
+      <li>최근 3개월 임금총액 7,080,000원(기본급 600만 + 기타수당 108만), 총일수 92일</li>
+      <li>연간 상여금 4,000,000원 × 3/12 = <b>1,000,000원</b></li>
+      <li>연차수당 300,000원 × 3/12 = <b>75,000원</b></li>
+      <li>1일 평균임금 = (7,080,000 + 1,000,000 + 75,000) ÷ 92 = <b>88,641.30원</b></li>
+      <li>퇴직금 = 88,641.30 × 30 × 1,080 ÷ 365 = <b>약 7,868,434원</b></li>
+    </ul>
+
+    <h3 class="sub-title">예시 · 입사 2025-01-01, 퇴사 2025-12-31 (재직 365일, 월 통상임금 3,000,000원)</h3>
+    <ul class="rules">
+      <li>1일 통상임금 = 3,000,000 ÷ 209 × 8 = <b>114,832.54원</b></li>
+      <li>평균임금이 이보다 낮으면 통상임금을 기준으로 계산해 퇴직금은 <b>3,444,976원</b></li>
+      <li>재직 364일(1년 미만)이라면 법정 퇴직금은 <b>0원</b></li>
+    </ul>
+    <p class="result-note"><strong>참고</strong> — 위 예시는 이해를 돕기 위한 단순 계산이며, 실제 퇴직금은 회사의 임금 구성·상여금 지급 조건·연차 발생 구조에 따라 달라질 수 있습니다.</p>
+  </section>
+
+  <!-- ================================ 적용 기준 ================================ -->
+  <section class="card" id="basis" aria-labelledby="basis-title">
+    <h2 class="section-title" id="basis-title">적용 기준 및 참고 사항</h2>
+    <p class="basis-meta">기준일 2026. 12. 22. · 이 계산기는 참고용 추정 도구입니다.</p>
+    <ul class="rules">
+      <li><b>지급 대상</b> — 4주간을 평균하여 1주간의 소정근로시간이 15시간 이상이고, 계속근로기간이 1년 이상인 근로자(근로자퇴직급여 보장법 제4조·제8조). 1년 미만·15시간 미만 근로자는 법정 퇴직금 대상이 아닙니다.</li>
+      <li><b>평균임금 산정 기간</b> — 퇴직일(산정사유 발생일) 이전 3개월간의 달력상 총일수(89~92일)입니다. 휴일·휴무일을 포함한 역일수로 셉니다.</li>
+      <li><b>임금총액</b> — 기본급, 각종 수당, 연장·야간·휴일수당 등 퇴직 전 3개월 동안 지급된 임금을 포함합니다. 실비변상적 금품, 임시·우연적 성과급 등 임금성이 없는 금품은 제외될 수 있습니다.</li>
+      <li><b>상여금·연차수당</b> — 정기상여금은 최근 12개월 지급액 × 3/12, 퇴직 전년도에 발생한 미사용 연차수당 × 3/12을 반영합니다. 퇴직으로 비로소 발생한 퇴직연도 연차수당은 포함하지 않습니다.</li>
+      <li><b>통상임금</b> — 월 통상임금을 주 40시간 기준 월 209시간으로 나눠 1일(8시간) 통상임금을 구합니다. 교대제·단시간·탄력근무 등은 소정근로시간이 달라 실제와 차이가 있을 수 있습니다.</li>
+      <li><b>퇴직소득세</b> — 퇴직금 전액을 과세대상 퇴직소득으로 보고 소득세법 제48조·제55조에 따라 간이 추정합니다. 비과세 소득(장해보상금 등), 중간정산, 퇴직연금 과세이연·기납부세액, 세액공제, 근속연수 산정 예외 등은 반영하지 않았습니다.</li>
+      <li><b>지급 기한</b> — 사용자는 근로자가 퇴직한 경우 지급사유가 발생한 날부터 14일 이내에 퇴직금을 지급해야 합니다(근로자퇴직급여 보장법 제9조).</li>
+    </ul>
+
+    <h3 class="sub-title">참고 자료</h3>
+    <ol class="sources">
+      <li>국가법령정보센터 — 근로기준법 제2조(정의)·제34조(퇴직급여제도), 근로자퇴직급여 보장법 제4조·제8조·제9조: <a href="https://www.law.go.kr" target="_blank" rel="noopener">www.law.go.kr</a></li>
+      <li>국가법령정보센터 — 소득세법 제48조(퇴직소득공제)·제55조(세율): <a href="https://www.law.go.kr" target="_blank" rel="noopener">www.law.go.kr</a></li>
+      <li>고용노동부 — 퇴직금 계산기 및 평균임금 산정 안내: <a href="https://www.moel.go.kr" target="_blank" rel="noopener">www.moel.go.kr</a></li>
+      <li>고용노동부 고객센터 1350 — 평균임금·상여금·연차수당 산입 행정해석 안내: <a href="https://1350.moel.go.kr" target="_blank" rel="noopener">1350.moel.go.kr</a></li>
+      <li>국세청 — 퇴직소득세 계산방법: <a href="https://www.nts.go.kr" target="_blank" rel="noopener">www.nts.go.kr</a></li>
+    </ol>
+  </section>
+
+  <!-- ================================ FAQ ================================ -->
+  <section class="card" id="faq" aria-labelledby="faq-title">
+    <h2 class="section-title" id="faq-title">자주 묻는 질문 (FAQ)</h2>
+    <p class="section-desc">퇴직금 계산에서 가장 많이 묻는 질문 4가지입니다.</p>
+
+    <details class="faq-item">
+      <summary>퇴직금은 어떻게 계산되나요?</summary>
+      <div class="faq-body">
+        <p>법정 퇴직금은 <strong>1일 평균임금 × 30일 × 재직일수 ÷ 365</strong>로 계산합니다. 1일 평균임금은 퇴직 전 3개월 동안 지급된 임금총액을 그 기간의 총일수(89~92일)로 나눈 금액이고, 정기상여금과 연차수당은 각각 3/12을 더합니다.</p>
+        <p>이렇게 나온 평균임금이 1일 통상임금보다 적으면 <strong>통상임금을 평균임금으로</strong> 봅니다(근로기준법 제2조 제1항 제6호 단서).</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>1년 미만으로 일한 경우에도 퇴직금을 받을 수 있나요?</summary>
+      <div class="faq-body">
+        <p>근로자퇴직급여 보장법 제4조·제8조에 따라 <strong>4주간을 평균해 1주간의 소정근로시간이 15시간 이상</strong>이고 <strong>계속근로기간이 1년 이상</strong>인 근로자에게 사용자는 계속근로기간 1년에 대하여 30일분 이상의 평균임금을 퇴직금으로 지급해야 합니다.</p>
+        <p>따라서 1년 미만이거나 주 15시간 미만 근로자는 법정 퇴직금 지급 대상이 아닙니다. 다만 취업규칙·단체협약·근로계약에서 정했다면 그 기준에 따라 지급받을 수 있습니다.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>상여금과 연차수당도 퇴직금에 포함되나요?</summary>
+      <div class="faq-body">
+        <p>취업규칙·단체협약·근로계약 등에 따라 정기적으로 지급되는 <strong>상여금</strong>은 퇴직 전 12개월 동안 지급받은 전액을 3/12로 나눈 금액을 평균임금에 포함합니다. <strong>연차수당</strong>도 퇴직 전년도에 발생한 연차유급휴가 중 미사용한 일수에 대한 수당의 3/12을 포함합니다.</p>
+        <p>다만 퇴직으로 인해 비로소 지급사유가 발생한 퇴직연도의 연차수당은 산정사유 발생일 이전에 지급된 임금이 아니어서 포함하지 않는 것이 고용노동부 행정해석입니다.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>퇴직소득세는 얼마나 떼나요?</summary>
+      <div class="faq-body">
+        <p>퇴직급여에서 <strong>근속연수공제</strong>를 빼고 근속연수로 나눈 뒤 12를 곱한 <strong>환산급여</strong>에서 <strong>환산급여공제</strong>를 뺀 과세표준에 기본세율(6~45%)을 적용해 환산산출세액을 구합니다. 그 금액을 다시 12로 나누고 근속연수를 곱한 것이 퇴직소득 산출세액이며, 여기에 지방소득세 10%가 더해집니다(소득세법 제48조·제55조).</p>
+        <p>이 계산기의 퇴직소득세는 비과세 소득, 중간정산, 퇴직연금 과세이연, 세액공제 등을 반영하지 않은 간이 추정입니다. 실제 원천징수세액은 회사가 발급하는 퇴직소득 원천징수영수증에서 확인하세요.</p>
+      </div>
+    </details>
+  </section>
+
+  <div class="ad-slot" id="ad-bottom" aria-label="광고 영역">
+    <span class="ad-placeholder">광고 자리 · 콘텐츠 하단</span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/about.html">사이트 소개</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/blog/">블로그</a>
+      <a href="mailto:dinoeh25@gmail.com">문의</a>
+      <a href="/salary/">실수령액 계산기</a>
+      <a href="/jeonse-wolse/">전월세 계산기</a>
+      <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+      <a href="/severance/">퇴직금 계산기</a>
+      <a href="/unemployment/">실업급여 계산기</a>
+    </div>
+    <p><strong>면책 안내</strong> — 이 페이지의 계산 결과는 2026년 12월 22일 기준 공개된 법령·고시·보도자료를 바탕으로 한 참고용 추정치이며, 법적·세무적 효력이 없습니다. 실제 퇴직금·세액은 급여대장, 퇴직소득 원천징수영수증과 고용노동부·국세청 안내를 확인하세요.</p>
+    <p>© 2026 알짜 금융 계산기 · 퇴직금 계산기 · <a href="#top">맨 위로 ↑</a></p>
+  </footer>
+</main>
+
+<!-- ============================ 계산 엔진 (DOM 비의존) ============================ -->
+<script id="sev-engine">
+/* ==========================================================================
+   퇴직금 · 퇴직소득세 간이 추정 계산 엔진 (DOM 비의존 · 단위 테스트 가능)
+   기준일: 2026-12-22
+   근거: 근로기준법 제2조·제34조, 근로자퇴직급여 보장법 제4조·제8조,
+         소득세법 제48조·제55조
+   ========================================================================== */
+var SEV = (function () {
+  'use strict';
+
+  var MS_DAY = 86400000;
+  var ORDINARY_MONTH_HOURS = 209; /* 주 40시간 기준 월 소정근로시간 */
+  var ORDINARY_DAY_HOURS = 8;
+  var MIN_SERVICE_DAYS = 365;     /* 계속근로 1년 이상 */
+
+  /* 소득세법 제55조 제1항 기본세율 (2026년 귀속) */
+  var TAX_BRACKETS = [
+    { limit: 14000000,   rate: 0.06, deduct: 0 },
+    { limit: 50000000,   rate: 0.15, deduct: 1260000 },
+    { limit: 88000000,   rate: 0.24, deduct: 5760000 },
+    { limit: 150000000,  rate: 0.35, deduct: 15440000 },
+    { limit: 300000000,  rate: 0.38, deduct: 19940000 },
+    { limit: 500000000,  rate: 0.40, deduct: 25940000 },
+    { limit: 1000000000, rate: 0.42, deduct: 35940000 },
+    { limit: Infinity,   rate: 0.45, deduct: 65940000 }
+  ];
+
+  function pos(v) {
+    v = Number(v);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function floorWon(x) {
+    return Math.floor(x + 1e-7);
+  }
+  function floor10(x) {
+    /* 부동소수점 오차 보정 */
+    return Math.floor(x / 10 + 1e-7) * 10;
+  }
+
+  /* YYYY-MM-DD → UTC 자정 Date (타임존 영향 제거) */
+  function parseDate(str) {
+    if (typeof str !== 'string') return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str);
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    var dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    return dt;
+  }
+
+  /* 재직일수: 입사일과 퇴사일(마지막 근무일)을 모두 포함 */
+  function serviceDays(joinStr, leaveStr) {
+    var a = parseDate(joinStr), b = parseDate(leaveStr);
+    if (!a || !b) return 0;
+    var diff = Math.floor((b.getTime() - a.getTime()) / MS_DAY) + 1;
+    return diff > 0 ? diff : 0;
+  }
+
+  function daysInMonth(y, m0) {
+    return new Date(Date.UTC(y, m0 + 1, 0)).getUTCDate();
+  }
+  function addMonthsClamped(dt, n) {
+    var total = dt.getUTCMonth() + n;
+    var ny = dt.getUTCFullYear() + Math.floor(total / 12);
+    var nm = ((total % 12) + 12) % 12;
+    var nd = Math.min(dt.getUTCDate(), daysInMonth(ny, nm));
+    return new Date(Date.UTC(ny, nm, nd));
+  }
+
+  /*
+   * 세법상 근속연수 (소득세법 제48조 제1항)
+   * - 1개월 미만의 일수는 1개월로, 1년 미만의 월수는 1년으로 봄
+   */
+  function taxServiceYears(joinStr, leaveStr) {
+    var a = parseDate(joinStr), b = parseDate(leaveStr);
+    if (!a || !b || b.getTime() < a.getTime()) return 1;
+    var end = new Date(b.getTime() + MS_DAY); /* 퇴사일 다음날 = 근속기간 종료일 */
+    var months = (end.getUTCFullYear() - a.getUTCFullYear()) * 12 + (end.getUTCMonth() - a.getUTCMonth());
+    if (end.getUTCDate() < a.getUTCDate()) months -= 1;
+    if (months < 0) months = 0;
+    var fullEnd = addMonthsClamped(a, months);
+    var remDays = Math.floor((end.getTime() - fullEnd.getTime()) / MS_DAY);
+    if (remDays > 0) months += 1;
+    if (months < 12) months = 12; /* 1년 미만은 1년으로 */
+    return months / 12;
+  }
+
+  /* 근속연수공제 (소득세법 제48조 제1항 제1호) */
+  function serviceDeduction(years) {
+    var y = Math.max(0, Number(years) || 0);
+    if (y <= 5) return 1000000 * y;
+    if (y <= 10) return 5000000 + 2000000 * (y - 5);
+    if (y <= 20) return 15000000 + 2500000 * (y - 10);
+    return 40000000 + 3000000 * (y - 20);
+  }
+
+  /* 환산급여공제 (소득세법 제48조 제1항 제2호) */
+  function convertedDeduction(x) {
+    var w = Math.max(0, Number(x) || 0);
+    if (w <= 8000000 + 1e-9) return w;
+    if (w <= 70000000 + 1e-9) return 8000000 + (w - 8000000) * 0.6;
+    if (w <= 100000000 + 1e-9) return 45200000 + (w - 70000000) * 0.55;
+    if (w <= 300000000 + 1e-9) return 61700000 + (w - 100000000) * 0.45;
+    return 151700000 + (w - 300000000) * 0.35;
+  }
+
+  function bracketInfo(base) {
+    var b = Math.max(0, Number(base) || 0);
+    for (var i = 0; i < TAX_BRACKETS.length; i++) {
+      if (b <= TAX_BRACKETS[i].limit) return TAX_BRACKETS[i];
+    }
+    return TAX_BRACKETS[TAX_BRACKETS.length - 1];
+  }
+
+  /* 과세표준에 대한 기본세율 산출세액 */
+  function progressiveTax(base) {
+    var b = Math.max(0, Number(base) || 0);
+    if (b <= 0) return 0;
+    var br = bracketInfo(b);
+    return Math.max(0, b * br.rate - br.deduct);
+  }
+
+  /*
+   * 퇴직소득세 간이 추정
+   * input: { retirementIncome(퇴직소득금액), serviceYears(근속연수) }
+   */
+  function calcTax(retirementIncome, serviceYears) {
+    var income = Math.max(0, Number(retirementIncome) || 0);
+    var years = Math.max(1, Number(serviceYears) || 1);
+    var svcDed = serviceDeduction(years);
+    if (svcDed > income) svcDed = income; /* 소득세법 제48조 제2항 */
+    var after = income - svcDed;
+    var convertedWage = after / years * 12;
+    var convDed = convertedDeduction(convertedWage);
+    if (convDed > convertedWage) convDed = convertedWage;
+    var taxBase = Math.max(0, convertedWage - convDed);
+    var br = bracketInfo(taxBase);
+    var convertedTax = progressiveTax(taxBase);
+    var incomeTaxRaw = convertedTax / 12 * years;
+    var incomeTax = floor10(incomeTaxRaw);
+    var localTax = floor10(incomeTax * 0.1);
+    var totalTax = incomeTax + localTax;
+    return {
+      retirementIncome: income,
+      serviceYears: years,
+      serviceDeduction: svcDed,
+      convertedWage: convertedWage,
+      convertedDeduction: convDed,
+      taxBase: taxBase,
+      bracketRate: taxBase > 0 ? br.rate : 0,
+      bracketDeduct: taxBase > 0 ? br.deduct : 0,
+      convertedTax: convertedTax,
+      incomeTax: incomeTax,
+      localTax: localTax,
+      totalTax: totalTax,
+      netSeverance: Math.max(0, income - totalTax)
+    };
+  }
+
+  /*
+   * input: {
+   *   joinDate, leaveDate (YYYY-MM-DD, 퇴사일은 마지막 근무일),
+   *   wage3m (최근 3개월 임금 총액), periodDays (최근 3개월 총일수),
+   *   annualBonus (최근 1년 정기상여금), annualLeave (연차수당),
+   *   monthlyOrdinary (월 통상임금)
+   * }
+   */
+  function calc(input) {
+    input = input || {};
+    var days = serviceDays(input.joinDate, input.leaveDate);
+    var eligible = days >= MIN_SERVICE_DAYS;
+
+    var wage3m = pos(input.wage3m);
+    var periodDays = Math.round(pos(input.periodDays));
+    if (!periodDays) periodDays = 92;
+    var bonus = pos(input.annualBonus);
+    var leave = pos(input.annualLeave);
+    var bonusAdded = bonus * 3 / 12;
+    var leaveAdded = leave * 3 / 12;
+    var totalWage = wage3m + bonusAdded + leaveAdded;
+    var avgDaily = totalWage / periodDays;
+
+    var monthlyOrdinary = pos(input.monthlyOrdinary);
+    var dailyOrdinary = monthlyOrdinary / ORDINARY_MONTH_HOURS * ORDINARY_DAY_HOURS;
+
+    var basis = 'average';
+    var appliedDaily = avgDaily;
+    if (dailyOrdinary > avgDaily) {
+      basis = 'ordinary';
+      appliedDaily = dailyOrdinary;
+    }
+
+    var severanceRaw = eligible ? appliedDaily * 30 * days / 365 : 0;
+    var severance = eligible ? floorWon(severanceRaw) : 0;
+
+    var years = taxServiceYears(input.joinDate, input.leaveDate);
+    var tax = calcTax(severance, years);
+
+    return {
+      joinDate: input.joinDate,
+      leaveDate: input.leaveDate,
+      serviceDays: days,
+      eligible: eligible,
+      wage3m: wage3m,
+      periodDays: periodDays,
+      annualBonus: bonus,
+      annualLeave: leave,
+      bonusAdded: bonusAdded,
+      leaveAdded: leaveAdded,
+      totalWage: totalWage,
+      avgDaily: avgDaily,
+      monthlyOrdinary: monthlyOrdinary,
+      dailyOrdinary: dailyOrdinary,
+      appliedDaily: appliedDaily,
+      basis: basis,
+      severanceRaw: severanceRaw,
+      severance: severance,
+      serviceYears: years,
+      retirementIncome: tax.retirementIncome,
+      serviceDeduction: tax.serviceDeduction,
+      convertedWage: tax.convertedWage,
+      convertedDeduction: tax.convertedDeduction,
+      taxBase: tax.taxBase,
+      bracketRate: tax.bracketRate,
+      bracketDeduct: tax.bracketDeduct,
+      convertedTax: tax.convertedTax,
+      incomeTax: tax.incomeTax,
+      localTax: tax.localTax,
+      totalTax: tax.totalTax,
+      netSeverance: eligible ? Math.max(0, severance - tax.totalTax) : 0,
+      effectiveTaxRate: severance > 0 ? tax.totalTax / severance * 100 : 0
+    };
+  }
+
+  return {
+    TAX_BRACKETS: TAX_BRACKETS,
+    ORDINARY_MONTH_HOURS: ORDINARY_MONTH_HOURS,
+    MIN_SERVICE_DAYS: MIN_SERVICE_DAYS,
+    parseDate: parseDate,
+    serviceDays: serviceDays,
+    taxServiceYears: taxServiceYears,
+    serviceDeduction: serviceDeduction,
+    convertedDeduction: convertedDeduction,
+    progressiveTax: progressiveTax,
+    calcTax: calcTax,
+    calc: calc
+  };
+})();
+</script>
+
+<!-- ================================ UI 스크립트 ================================ -->
+<script>
+(function () {
+  'use strict';
+
+  function $(id) { return document.getElementById(id); }
+  function parseAmount(str) {
+    var d = String(str == null ? '' : str).replace(/[^0-9]/g, '');
+    return d ? parseInt(d, 10) : 0;
+  }
+  function fmtNum(n) { return Math.round(Number(n) || 0).toLocaleString('ko-KR'); }
+  function fmtWon(n) { return fmtNum(n) + '원'; }
+  function fmtWon2(n) { /* 원 단위 미만(소수) 표시 */
+    var x = Number(n) || 0;
+    return x.toLocaleString('ko-KR', { maximumFractionDigits: 2 }) + '원';
+  }
+  function trim0(s) { return String(s).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''); }
+
+  var joinDate = $('joinDate'), leaveDate = $('leaveDate'),
+      wage3m = $('wage3m'), periodDays = $('periodDays'), monthlyOrdinary = $('monthlyOrdinary'),
+      annualBonus = $('annualBonus'), annualLeave = $('annualLeave');
+
+  function fmtInputAmount(input) {
+    var v = parseAmount(input.value);
+    input.value = v ? fmtNum(v) : '';
+    return v;
+  }
+
+  function render() {
+    var r = SEV.calc({
+      joinDate: joinDate.value,
+      leaveDate: leaveDate.value,
+      wage3m: parseAmount(wage3m.value),
+      periodDays: parseFloat(periodDays.value) || 0,
+      annualBonus: parseAmount(annualBonus.value),
+      annualLeave: parseAmount(annualLeave.value),
+      monthlyOrdinary: parseAmount(monthlyOrdinary.value)
+    });
+
+    var box = $('resultBox');
+    if (r.eligible) {
+      box.className = 'result';
+      $('rEligibleNote').textContent = '계속근로기간 1년 이상 · 재직 ' + fmtNum(r.serviceDays) + '일 기준입니다. 회사 규정이 더 유리하면 회사 기준이 우선합니다.';
+    } else {
+      box.className = 'result is-zero';
+      $('rEligibleNote').textContent = r.serviceDays > 0
+        ? '재직 ' + fmtNum(r.serviceDays) + '일로 계속근로기간 1년(365일) 미만입니다. 법정 퇴직금 지급 대상이 아니거나, 취업규칙·근로계약에 따라 달라질 수 있습니다.'
+        : '입사일과 퇴사일을 올바르게 입력하세요. (퇴사일은 마지막 근무일)';
+    }
+
+    $('rSeverance').textContent = fmtNum(r.severance);
+    $('rSeverance2').textContent = fmtWon(r.severance);
+    $('rDays').textContent = fmtNum(r.serviceDays) + '일';
+    $('rAppliedDaily').textContent = fmtWon(r.appliedDaily);
+    $('rAppliedDaily2').textContent = fmtWon(r.appliedDaily);
+
+    var badge = $('rBasisBadge');
+    if (!r.eligible) {
+      badge.className = 'result-badge is-zero';
+      badge.textContent = '1년 미만 · 법정 퇴직금 0원';
+    } else if (r.basis === 'ordinary') {
+      badge.className = 'result-badge is-ordinary';
+      badge.textContent = '통상임금 하한 적용 (통상임금 > 평균임금)';
+    } else {
+      badge.className = 'result-badge';
+      badge.textContent = '평균임금 적용';
+    }
+
+    $('rWage3m').textContent = fmtWon(r.wage3m);
+    $('rBonusAdded').textContent = fmtWon(r.bonusAdded);
+    $('rLeaveAdded').textContent = fmtWon(r.leaveAdded);
+    $('rTotalWage').textContent = fmtWon(r.totalWage);
+    $('rAvgFormula').textContent = fmtWon(r.totalWage) + ' ÷ ' + fmtNum(r.periodDays) + '일';
+    $('rAvgDaily').textContent = fmtWon2(r.avgDaily);
+    $('rOrdinaryDaily').textContent = fmtWon2(r.dailyOrdinary);
+    if (r.basis === 'ordinary') {
+      $('rAppliedBasis').textContent = '통상임금이 평균임금보다 높아 통상임금을 평균임금으로 봅니다';
+    } else {
+      $('rAppliedBasis').textContent = '평균임금이 통상임금보다 높아 평균임금을 적용합니다';
+    }
+    $('rSevFormula').textContent = fmtWon(r.appliedDaily) + ' × 30일 × ' + fmtNum(r.serviceDays) + '일 ÷ 365';
+
+    $('rTaxYears').textContent = trim0((Math.round(r.serviceYears * 100) / 100).toFixed(2)) + '년';
+    $('rRetIncome').textContent = fmtWon(r.retirementIncome);
+    $('rServiceDed').textContent = fmtWon(r.serviceDeduction);
+    $('rConvertedWage').textContent = fmtWon(r.convertedWage);
+    $('rConvertedDed').textContent = fmtWon(r.convertedDeduction);
+    $('rTaxBase').textContent = fmtWon(r.taxBase);
+    $('rConvertedTax').textContent = fmtWon(r.convertedTax);
+    if (r.taxBase > 0) {
+      $('rConvertedTaxBasis').textContent = '과세표준 × ' + trim0(String(Math.round(r.bracketRate * 1000) / 10)) + '%' +
+        (r.bracketDeduct > 0 ? ' − 누진공제 ' + fmtWon(r.bracketDeduct) : '');
+    } else {
+      $('rConvertedTaxBasis').textContent = '과세표준 0원 (공제로 전액 차감)';
+    }
+    $('rIncomeTax').textContent = fmtWon(r.incomeTax);
+    $('rLocalTax').textContent = fmtWon(r.localTax);
+    $('rTotalTax').textContent = fmtWon(r.totalTax);
+    $('rTotalTax2').textContent = fmtWon(r.totalTax);
+    $('rNetSeverance').textContent = '세후 ' + fmtWon(r.netSeverance);
+    $('rNetSeverance2').textContent = fmtWon(r.netSeverance);
+
+    if (!r.eligible) {
+      $('rTaxNote').innerHTML = '<strong>참고</strong> — 재직 1년 미만은 법정 퇴직금이 0원이라 퇴직소득세도 0원으로 표시됩니다.';
+    } else if (r.totalTax === 0) {
+      $('rTaxNote').innerHTML = '<strong>참고</strong> — 근속연수·환산급여 공제로 퇴직소득세가 0원으로 추정됩니다. 실제 세액은 급여·근속·비과세 여부에 따라 달라질 수 있습니다.';
+    } else {
+      $('rTaxNote').innerHTML = '<strong>참고</strong> — 실효세율 약 ' + trim0((Math.round(r.effectiveTaxRate * 100) / 100).toFixed(2)) + '%로 추정됩니다. 실제 원천징수세액은 퇴직소득 원천징수영수증으로 확인하세요.';
+    }
+  }
+
+  function bindAmount(input) {
+    input.addEventListener('input', render);
+    input.addEventListener('blur', function () { fmtInputAmount(input); render(); });
+  }
+  [wage3m, monthlyOrdinary, annualBonus, annualLeave].forEach(bindAmount);
+  joinDate.addEventListener('change', render);
+  leaveDate.addEventListener('change', render);
+  periodDays.addEventListener('input', render);
+  periodDays.addEventListener('blur', render);
+
+  render();
+})();
+</script>
+</body>
+</html>
