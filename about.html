@@ -118,6 +118,8 @@
       <a href="/salary/">실수령액</a>
       <a href="/jeonse-wolse/">전월세</a>
       <a href="/freelancer-tax/">3.3% 계산기</a>
+      <a href="/severance/">퇴직금</a>
+      <a href="/unemployment/">실업급여</a>
       <a href="/blog/">블로그</a>
     </nav>
   </div>
@@ -132,7 +134,7 @@
 
   <section class="card">
     <h2>알짜 금융 계산기란?</h2>
-    <p><strong>알짜 금융 계산기</strong>(<a href="https://dinoeh25.github.io/">dinoeh25.github.io</a>)는 연봉·월급 실수령액, 전세와 월세의 손익 비교, 프리랜서 3.3% 원천징수와 5월 종합소득세 예상액처럼 헷갈리기 쉬운 생활 금융 계산을 누구나 쉽게 해 볼 수 있도록 만든 무료 웹사이트입니다.</p>
+    <p><strong>알짜 금융 계산기</strong>(<a href="https://dinoeh25.github.io/">dinoeh25.github.io</a>)는 연봉·월급 실수령액, 전세와 월세의 손익 비교, 프리랜서 3.3% 원천징수와 5월 종합소득세 예상액, 퇴직금·퇴직소득세, 실업급여(구직급여)처럼 헷갈리기 쉬운 생활 금융 계산을 누구나 쉽게 해 볼 수 있도록 만든 무료 웹사이트입니다.</p>
     <p>모든 계산기는 별도의 앱 설치나 회원가입 없이 웹 브라우저에서 바로 동작하며, 입력한 금액과 조건은 서버로 전송·저장되지 않고 사용자의 기기(브라우저) 안에서만 계산됩니다.</p>
     <div class="calc-list">
       <a class="calc-link" href="/salary/">
@@ -147,12 +149,20 @@
         <strong>🧾 프리랜서 3.3%·부업 소득 계산기</strong>
         <span>세전 ↔ 실수령액 변환(10원 미만 절사), 단순경비율 기준 5월 종합소득세 예상 정산</span>
       </a>
+      <a class="calc-link" href="/severance/">
+        <strong>💼 퇴직금·퇴직소득세 계산기</strong>
+        <span>최근 3개월 급여·상여금·연차수당(3/12)으로 평균임금과 법정 퇴직금, 통상임금 하한, 퇴직소득세 간이 추정</span>
+      </a>
+      <a class="calc-link" href="/unemployment/">
+        <strong>📋 실업급여(구직급여) 계산기</strong>
+        <span>2026·2027년 1일 상·하한액, 나이·고용보험 가입기간별 소정급여일수(120~270일), 예상 총 수급액</span>
+      </a>
     </div>
   </section>
 
   <section class="card">
     <h2>계산 기준 및 공식 출처</h2>
-    <p>각 계산기는 계산 방식과 적용 기준을 페이지 안에 공개하고, 공신력 있는 법령·고시·기관 자료를 근거로 삼습니다. 기준일은 <strong>2026년 12월 16일</strong>이며, 이후 법령·요율·금리가 바뀌면 반영해 업데이트합니다.</p>
+    <p>각 계산기는 계산 방식과 적용 기준을 페이지 안에 공개하고, 공신력 있는 법령·고시·기관 자료를 근거로 삼습니다. 기준일은 <strong>2026년 12월 22일</strong>이며, 이후 법령·요율·금리가 바뀌면 반영해 업데이트합니다.</p>
 
     <h3>💵 실수령액 계산기</h3>
     <ul>
@@ -175,6 +185,23 @@
       <li><b>참고</b> — 공식과 예시는 <a href="/freelancer-tax/#formula">프리랜서 3.3% 계산기 ‘계산 공식’</a>에 있습니다.</li>
     </ul>
 
+    <h3>💼 퇴직금 계산기</h3>
+    <ul>
+      <li><b>법정 퇴직금</b> — 근로기준법 제2조(평균임금·통상임금), 제34조(퇴직급여제도), 근로자퇴직급여 보장법 제4조·제8조·제9조. 퇴직금 = 적용 1일 임금 × 30일 × 재직일수 ÷ 365, 계속근로기간 1년 이상·4주 평균 주 15시간 이상 근로자 대상.</li>
+      <li><b>평균임금·통상임금</b> — 최근 3개월 임금총액 ÷ 3개월 총일수(89~92일). 정기상여금은 최근 1년 지급액 × 3/12, 퇴직 전년도 발생 미사용 연차수당은 × 3/12을 반영하며, 평균임금이 통상임금(월 통상임금 ÷ 209 × 8)보다 적으면 통상임금을 평균임금으로 봅니다.</li>
+      <li><b>퇴직소득세</b> — 소득세법 제48조(근속연수공제·환산급여공제), 제55조(기본세율 6~45%, 연분연승)를 적용한 간이 추정이며, 비과세·중간정산·퇴직연금 과세이연·세액공제 등은 반영하지 않습니다.</li>
+      <li><b>참고</b> — 공식과 예시는 <a href="/severance/#formula">퇴직금 계산기 ‘계산 공식’</a>에 있습니다.</li>
+    </ul>
+
+    <h3>📋 실업급여 계산기</h3>
+    <ul>
+      <li><b>구직급여일액</b> — 고용보험법 제45조·제46조. 기초일액(이직 전 평균임금)의 60%를 지급하되, 기초일액 상한 113,500원(시행령 제68조) × 60% = 1일 상한액, 최저임금 × 1일 소정근로시간 × 80% = 1일 하한액을 적용합니다.</li>
+      <li><b>2026년 기준</b> — 최저임금 10,320원(고용노동부 고시 제2025-47호), 8시간 하한액 66,048원, 1일 상한액 68,100원(2026. 1. 1. 이후 이직자).</li>
+      <li><b>2027년 기준</b> — 최저임금 10,700원(고용노동부 고시 제2026-60호), 8시간 하한액 68,480원. 현행 시행령상 상한액 68,100원보다 하한이 높아 고용보험법 제46조 제2항에 따라 하한액이 지급됩니다. 상한액을 하한액의 103% 수준으로 연동하는 시행령 개정안(약 70,568원)은 2026. 12. 22. 현재 공포 전입니다.</li>
+      <li><b>소정급여일수</b> — 이직일 기준 만 50세 미만 / 만 50세 이상·장애인, 고용보험 피보험기간(1년 미만~10년 이상)에 따라 120~270일(고용보험법 별표 1). 피보험 단위기간 180일 미만은 수급 자격이 없습니다.</li>
+      <li><b>참고</b> — 공식과 소정급여일수표는 <a href="/unemployment/#formula">실업급여 계산기 ‘계산 공식’</a>에 있습니다.</li>
+    </ul>
+
     <h3>공공 자료 출처</h3>
     <ul>
       <li>국가법령정보센터 — <a href="https://www.law.go.kr" target="_blank" rel="noopener">www.law.go.kr</a></li>
@@ -182,6 +209,7 @@
       <li>한국은행 경제통계시스템 — <a href="https://ecos.bok.or.kr" target="_blank" rel="noopener">ecos.bok.or.kr</a></li>
       <li>주택도시보증공사(HUG) — <a href="https://www.khug.or.kr" target="_blank" rel="noopener">www.khug.or.kr</a> · 한국주택금융공사(HF) — <a href="https://www.hf.go.kr" target="_blank" rel="noopener">www.hf.go.kr</a></li>
       <li>국토교통부 실거래가 공개시스템 — <a href="https://rt.molit.go.kr" target="_blank" rel="noopener">rt.molit.go.kr</a></li>
+      <li>고용노동부 — <a href="https://www.moel.go.kr" target="_blank" rel="noopener">www.moel.go.kr</a> · 고용24 <a href="https://www.work24.go.kr" target="_blank" rel="noopener">www.work24.go.kr</a> · 고용보험 <a href="https://www.ei.go.kr" target="_blank" rel="noopener">www.ei.go.kr</a></li>
     </ul>
 
     <div class="callout"><b>면책 안내</b> — 이 사이트의 모든 계산 결과는 공개된 법령·고시·보도자료를 바탕으로 한 참고용 추정치이며, 법적·세무적·금융 자문이 아닙니다. 실제 세액·대출 금액·보증금 반환 등은 관련 기관의 공식 고지와 계약서, 전문가 상담을 확인하세요.</div>
@@ -213,6 +241,8 @@
       <a href="/salary/">실수령액 계산기</a>
       <a href="/jeonse-wolse/">전월세 계산기</a>
       <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+      <a href="/severance/">퇴직금 계산기</a>
+      <a href="/unemployment/">실업급여 계산기</a>
     </div>
     <p>© 2026 알짜 금융 계산기 · <a href="#top">맨 위로 ↑</a></p>
   </footer>
