@@ -18,7 +18,7 @@
        summary: 목록 카드에 보여 줄 1~2문장 요약 (필수)
        description: <meta name="description"> 용 문장 (선택, 없으면 summary 사용)
        tags: 쉼표로 구분한 태그 (선택)
-       related: 함께 보여 줄 계산기 키, 쉼표 구분 (선택: salary, jeonse-wolse, freelancer-tax)
+       related: 함께 보여 줄 계산기 키, 쉼표 구분 (선택: salary, jeonse-wolse, freelancer-tax, severance, unemployment)
        sources: 참고 자료, '|' 로 구분 (선택)
      그 아래 마크다운 본문:
        ## 소제목 / ### 소제목 / - 목록 / 1. 목록 / > 인용 / **굵게** / [링크](주소)
@@ -67,15 +67,29 @@ CALCULATORS = {
         "name": "프리랜서 3.3%·부업 소득 계산기",
         "desc": "3.3% 원천징수 실수령액과 5월 종합소득세 예상액을 확인해 보세요.",
     },
+    "severance": {
+        "path": "/severance/",
+        "icon": "💼",
+        "name": "퇴직금·퇴직소득세 계산기",
+        "desc": "평균임금과 법정 퇴직금, 통상임금 하한, 퇴직소득세를 간이 추정해 보세요.",
+    },
+    "unemployment": {
+        "path": "/unemployment/",
+        "icon": "📋",
+        "name": "실업급여(구직급여) 계산기",
+        "desc": "2026·2027 상·하한액과 소정급여일수, 예상 총 수급액을 계산해 보세요.",
+    },
 }
 
 # 고정 페이지 (sitemap.xml 에 항상 들어가는 계산기·안내 페이지)
 STATIC_PAGES = [
-    ("/", "2026-12-16", "weekly", "1.0"),
+    ("/", "2026-12-22", "weekly", "1.0"),
     ("/salary/", "2026-12-16", "monthly", "0.9"),
     ("/jeonse-wolse/", "2026-12-16", "monthly", "0.9"),
     ("/freelancer-tax/", "2026-12-16", "monthly", "0.9"),
-    ("/about.html", "2026-12-16", "yearly", "0.3"),
+    ("/severance/", "2026-12-22", "monthly", "0.9"),
+    ("/unemployment/", "2026-12-22", "monthly", "0.9"),
+    ("/about.html", "2026-12-22", "yearly", "0.3"),
     ("/privacy.html", "2026-12-16", "yearly", "0.3"),
 ]
 
@@ -409,6 +423,8 @@ def head_html(title: str, description: str, canonical_url: str, og_type: str, ex
       <a href="/salary/">실수령액</a>
       <a href="/jeonse-wolse/">전월세</a>
       <a href="/freelancer-tax/">3.3% 계산기</a>
+      <a href="/severance/">퇴직금</a>
+      <a href="/unemployment/">실업급여</a>
       <a href="/blog/" aria-current="page">블로그</a>
     </nav>
   </div>
@@ -427,6 +443,8 @@ def footer_html() -> str:
       <a href="/salary/">실수령액 계산기</a>
       <a href="/jeonse-wolse/">전월세 계산기</a>
       <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+      <a href="/severance/">퇴직금 계산기</a>
+      <a href="/unemployment/">실업급여 계산기</a>
     </div>
     <p><strong>면책 안내</strong> — 블로그 글은 공개된 공식 발표·보도자료 등을 바탕으로 정리한 참고용 정보이며, 법적·세무적·금융 자문이 아닙니다. 실제 조건과 금액은 관련 기관의 공식 안내를 확인하세요.</p>
     <p>© 2026 {esc(SITE_NAME)} · <a href="#top">맨 위로 ↑</a></p>
@@ -578,23 +596,28 @@ def build_index_page(posts: list[dict]) -> str:
 
   <section class="card">
     <h2>알짜 금융 계산기도 함께 써 보세요</h2>
-    <p class="small">연봉 실수령액, 전세·월세 비교, 프리랜서 3.3% 계산을 로그인 없이 무료로 할 수 있어요.</p>
+    <p class="small">연봉 실수령액, 전세·월세 비교, 프리랜서 3.3%, 퇴직금, 실업급여 계산을 로그인 없이 무료로 할 수 있어요.</p>
     <div class="calc-list" style="margin-top:10px">
       <a class="calc-link" href="/salary/"><strong>💵 2026~2027 연봉·월급 실수령액 계산기</strong><span>4대보험과 세금을 뺀 월 예상 실수령액</span></a>
       <a class="calc-link" href="/jeonse-wolse/"><strong>🏠 전세 vs 월세·대출 이자 손익 비교 계산기</strong><span>월 실질 주거비와 연간 차이 비교</span></a>
       <a class="calc-link" href="/freelancer-tax/"><strong>🧾 프리랜서 3.3%·부업 소득 계산기</strong><span>3.3% 원천징수 실수령액과 종합소득세 예상</span></a>
+      <a class="calc-link" href="/severance/"><strong>💼 퇴직금·퇴직소득세 계산기</strong><span>평균임금과 법정 퇴직금, 통상임금 하한, 퇴직소득세 간이 추정</span></a>
+      <a class="calc-link" href="/unemployment/"><strong>📋 실업급여(구직급여) 계산기</strong><span>2026·2027 상·하한액과 소정급여일수, 예상 총 수급액</span></a>
     </div>
   </section>
 {footer_html()}"""
 
 
 def build_sitemap_xml(posts: list[dict]) -> str:
-    entries: list[tuple[str, str, str, str]] = list(STATIC_PAGES[:4])
+    info_paths = ("/about.html", "/privacy.html")
+    calc_pages = [e for e in STATIC_PAGES if e[0] not in info_paths]
+    info_pages = [e for e in STATIC_PAGES if e[0] in info_paths]
+    entries: list[tuple[str, str, str, str]] = list(calc_pages)
     latest = max((p["date"] for p in posts), default="2026-12-19")
     entries.append(("/blog/", latest, "daily", "0.9"))
     for p in posts:
         entries.append((f"/blog/{p['slug']}/", p["date"], "monthly", "0.8"))
-    entries.extend(STATIC_PAGES[4:])
+    entries.extend(info_pages)
 
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
