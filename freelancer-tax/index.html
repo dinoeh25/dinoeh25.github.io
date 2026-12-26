@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>프리랜서 3.3% 계산기 | 원천징수 실수령액·세전 역산·5월 종합소득세 참고</title>
-  <meta name="description" content="프리랜서·부업 사업소득의 3.3% 원천징수(소득세 3% + 지방소득세 0.3%, 10원 미만 절사)를 계산합니다. 세전 금액에서 실수령액을, 실수령액에서 세전 금액을 역산하고 연간 소득 기준 5월 종합소득세 예상 정산까지 참고해 보세요.">
-  <meta name="keywords" content="프리랜서 3.3%, 원천징수 계산기, 3.3% 계산기, 세전 실수령액, 실수령액 역산, 종합소득세 계산, 단순경비율, 프리랜서 세금, 부업 소득 세금">
+  <title>프리랜서 3.3%·2.2% 원천징수 계산기 | 실수령액·세전 역산·5월 종합소득세 참고</title>
+  <meta name="description" content="프리랜서·부업 사업소득 원천징수를 계산합니다. 2027년 1월 1일 이후 지급분은 2.2%(소득세 2% + 지방소득세 0.2%), 2026년 지급분과 의료보건·보험모집인 등 3.3% 유지 업종은 3.3%(소득세 3% + 지방소득세 0.3%), 각 세액 10원 미만 절사. 세전 금액에서 실수령액을, 실수령액에서 세전 금액을 역산하고 연간 소득 기준 5월 종합소득세 예상 정산까지 참고해 보세요.">
+  <meta name="keywords" content="프리랜서 3.3%, 프리랜서 2.2%, 2.2% 계산기, 3.3% 계산기, 원천징수 계산기, 인적용역 원천징수, 세전 실수령액, 실수령액 역산, 종합소득세 계산, 단순경비율, 프리랜서 세금, 부업 소득 세금">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#2563eb">
   <link rel="canonical" href="https://dinoeh25.github.io/freelancer-tax/">
@@ -13,12 +13,12 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="알짜 금융 계산기">
-  <meta property="og:title" content="프리랜서 3.3% 계산기 | 원천징수 실수령액·세전 역산">
-  <meta property="og:description" content="3.3% 원천징수를 뗀 실수령액과 세전 금액 역산, 연간 소득 기준 5월 종합소득세 예상 정산을 계산해 보세요.">
+  <meta property="og:title" content="프리랜서 3.3%·2.2% 원천징수 계산기 | 실수령액·세전 역산">
+  <meta property="og:description" content="2027년 지급분 2.2%, 2026년 지급분·3.3% 유지 업종 3.3% 원천징수를 뗀 실수령액과 세전 금액 역산, 연간 소득 기준 5월 종합소득세 예상 정산을 계산해 보세요.">
   <meta property="og:url" content="https://dinoeh25.github.io/freelancer-tax/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="프리랜서 3.3% · 부업 소득 계산기">
-  <meta name="twitter:description" content="3.3% 원천징수 실수령액 계산, 세전 역산, 5월 종합소득세 참고 안내.">
+  <meta name="twitter:title" content="프리랜서 3.3%·2.2% · 부업 소득 계산기">
+  <meta name="twitter:description" content="2027년 지급분 2.2%·2026년 지급분 3.3% 원천징수 실수령액 계산, 세전 역산, 5월 종합소득세 참고 안내.">
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3778130581679307" crossorigin="anonymous"></script>
@@ -39,12 +39,12 @@
     "@graph": [
       {
         "@type": "WebApplication",
-        "name": "프리랜서 3.3%·부업 소득 계산기",
+        "name": "프리랜서 3.3%·2.2%·부업 소득 계산기",
         "url": "https://dinoeh25.github.io/freelancer-tax/",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Any",
         "inLanguage": "ko-KR",
-        "description": "프리랜서 사업소득 3.3% 원천징수 실수령액 계산, 세전 금액 역산, 단순경비율 기준 5월 종합소득세 예상 정산을 제공하는 계산기",
+        "description": "프리랜서 사업소득 원천징수(2026년 지급분 3.3%, 2027년 1월 1일 이후 지급분 2.2%) 실수령액 계산, 세전 금액 역산, 단순경비율 기준 5월 종합소득세 예상 정산을 제공하는 계산기",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
       },
       {
@@ -52,13 +52,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "프리랜서 3.3% 원천징수는 어떻게 계산되나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "지급액의 3%를 소득세로, 그 소득세의 10%(지급액의 0.3%)를 지방소득세로 떼며, 각 세액은 10원 미만을 버립니다. 예를 들어 세전 2,500,000원이면 소득세 75,000원, 지방소득세 7,500원, 합계 82,500원을 원천징수하고 실수령액은 2,417,500원입니다. 근거는 소득세법 제129조 제1항 제3호(원천징수대상 사업소득 3%), 지방세법 제103조의13, 국고금 관리법 제47조입니다." }
+            "name": "프리랜서 3.3%·2.2% 원천징수는 어떻게 계산되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 31일까지 지급분은 지급액의 3%를 소득세로, 그 소득세의 10%(지급액의 0.3%)를 지방소득세로 떼어 합계 3.3%입니다. 2027년 1월 1일 이후 지급분은 소득세 2% + 지방소득세 0.2% = 2.2%입니다. 각 세액은 10원 미만을 버립니다. 예를 들어 세전 2,500,000원이면 3.3%는 소득세 75,000원·지방소득세 7,500원·합계 82,500원(실수령 2,417,500원), 2.2%는 소득세 50,000원·지방소득세 5,000원·합계 55,000원(실수령 2,445,000원)입니다. 근거는 소득세법 제129조 제1항 제3호(법률 제22151호, 2026. 12. 22. 공포, 2027. 1. 1. 시행, 부칙 제16조), 지방세법 제103조의13, 국고금 관리법 제47조입니다." }
           },
           {
             "@type": "Question",
-            "name": "3.3%를 떼면 세금이 끝나나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 3.3% 원천징수는 미리 내는 세금입니다. 다음 해 5월 종합소득세 신고에서 1년 소득 전체로 다시 계산해 필요경비와 소득공제·세액공제를 반영하므로, 원천징수한 세금보다 적으면 환급받고 많으면 추가로 납부합니다." }
+            "name": "원천징수 3.3%·2.2%를 떼면 세금이 끝나나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 3.3% 또는 2.2% 원천징수는 미리 내는 세금입니다. 다음 해 5월 종합소득세 신고에서 1년 소득 전체로 다시 계산해 필요경비와 소득공제·세액공제를 반영하므로, 원천징수한 세금보다 적으면 환급받고 많으면 추가로 납부합니다. 2027년 지급분은 2.2%만 미리 떼므로 최종 세액이 같다면 환급은 줄고 추가 납부는 늘어납니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "2027년 이후에는 어떤 소득이 2.2%이고, 어떤 소득이 3.3%인가요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 1일 이후 지급분부터 강사·작가·번역·디자인·개발·촬영·배달라이더 같은 계속·반복적 인적용역 사업소득은 2.2%가 적용됩니다. 반면 의료보건 용역(대통령령으로 정하는 범위), 보험모집인, 방문판매원·후원방문판매원, 음료품 계약배달 판매원 등은 2027년에도 3.3%가 유지됩니다. 적용 기준은 일한 날이 아니라 대금을 지급받은 날(지급일)입니다." }
           },
           {
             "@type": "Question",
@@ -67,8 +72,8 @@
           },
           {
             "@type": "Question",
-            "name": "프리랜서 3.3%와 기타소득 8.8%는 어떻게 다른가요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "계속·반복적으로 제공하는 인적용역의 대가는 사업소득으로 원천징수세율 3%(지방소득세 포함 3.3%)를 적용합니다. 반면 일시적인 강연료·원고료 등은 기타소득으로 8.8%(소득세 8% + 지방소득세 0.8%)가 적용될 수 있습니다. 어느 소득인지는 지급명세서·원천징수영수증의 소득 구분을 확인하세요." }
+            "name": "프리랜서 3.3%·2.2%와 기타소득 8.8%는 어떻게 다른가요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "계속·반복적으로 제공하는 인적용역의 대가는 사업소득으로 원천징수세율 3%(2027년 1월 1일 이후 지급분은 2%, 지방소득세 포함 3.3%·2.2%)를 적용합니다. 반면 일시적인 강연료·원고료 등은 기타소득으로 8.8%(소득세 8% + 지방소득세 0.8%)가 적용될 수 있습니다. 어느 소득인지는 지급명세서·원천징수영수증의 소득 구분을 확인하세요." }
           }
         ]
       }
@@ -147,6 +152,13 @@
     }
     .seg-btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
     .seg-btn[aria-pressed="true"] { background: var(--brand); color: #fff; box-shadow: 0 2px 8px rgba(37, 99, 235, .28); }
+
+    .rate-box { margin: 0 0 16px; padding: 12px 12px 11px; border: 1.5px solid #ddd6fe; border-radius: 14px; background: var(--plan-soft); }
+    .rate-box .label { margin-bottom: 7px; color: #5b21b6; }
+    .rate-seg { margin-bottom: 0; background: #ede9fe; }
+    .rate-seg .seg-btn { font-size: .84rem; padding: 10px 6px; line-height: 1.35; }
+    .rate-seg .seg-btn[aria-pressed="true"] { background: var(--plan); box-shadow: 0 2px 8px rgba(109, 40, 217, .28); }
+    .rate-box .hint { margin: 8px 0 0; color: #4b5563; }
 
     .field { margin-top: 14px; }
     .label { display: block; font-size: .86rem; font-weight: 700; color: var(--ink-2); margin-bottom: 7px; }
@@ -288,12 +300,13 @@
 <main id="top" class="wrap">
 
   <section class="hero">
-    <h1>프리랜서 3.3% · 부업 소득 계산기</h1>
-    <p>프리랜서·부업 사업소득에서 떼는 <strong>3.3% 원천징수</strong>(소득세 3% + 지방소득세 0.3%)를 계산합니다. 세전 금액에서 실수령액을, 실수령액에서 세전 금액을 역산하고, 연간 소득 기준 <strong>5월 종합소득세</strong> 예상 정산까지 참고해 보세요.</p>
+    <h1>프리랜서 3.3%·2.2% · 부업 소득 계산기</h1>
+    <p>프리랜서·부업 사업소득에서 떼는 원천징수를 계산합니다. <strong>2027년 1월 1일 이후 지급분은 2.2%</strong>(소득세 2% + 지방소득세 0.2%), <strong>2026년 지급분과 3.3% 유지 업종은 3.3%</strong>(소득세 3% + 지방소득세 0.3%)를 지급일 기준으로 골라, 세전 금액에서 실수령액을, 실수령액에서 세전 금액을 역산하고, 연간 소득 기준 <strong>5월 종합소득세</strong> 예상 정산까지 참고해 보세요.</p>
     <div class="badges">
-      <span class="badge">✔ 소득세법 제129조 · 10원 미만 절사</span>
+      <span class="badge">✔ 소득세법 제129조(법률 제22151호) · 10원 미만 절사</span>
+      <span class="badge">✔ 2027년 지급분 2.2% · 2026년 3.3%</span>
       <span class="badge">✔ 세전 ↔ 실수령 역산</span>
-      <span class="badge">✔ 기준일 2026. 12. 16.</span>
+      <span class="badge">✔ 기준일 2026. 12. 26.</span>
     </div>
     <div class="page-jump">
       <a href="#calculator">계산기</a>
@@ -318,10 +331,19 @@
 
   <!-- ================================ 계산기 ================================ -->
   <section class="card" id="calculator" aria-labelledby="calc-title">
-    <h2 class="section-title" id="calc-title">프리랜서 3.3% 원천징수 계산기</h2>
-    <p class="section-desc">지급 1건(회차) 기준으로 계산합니다. 금액은 원 단위로 입력하세요.</p>
+    <h2 class="section-title" id="calc-title">프리랜서 3.3%·2.2% 원천징수 계산기</h2>
+    <p class="section-desc">지급 1건(회차) 기준으로 계산합니다. 금액은 원 단위로 입력하고, 아래에서 <strong>지급일 기준 세율</strong>을 고르세요.</p>
 
     <noscript><p class="callout">이 계산기는 JavaScript가 켜져 있어야 동작합니다. 아래 ‘계산 공식’과 FAQ는 JavaScript 없이도 볼 수 있습니다.</p></noscript>
+
+    <div class="rate-box">
+      <span class="label" id="rateLabel">지급일 기준 원천징수세율</span>
+      <div class="seg rate-seg" role="group" aria-labelledby="rateLabel">
+        <button type="button" class="seg-btn" id="rateBtn2026" data-rate="2026" aria-pressed="true">2026년 지급분 · 3.3%</button>
+        <button type="button" class="seg-btn" id="rateBtn2027" data-rate="2027" aria-pressed="false">2027년 이후 지급분 · 2.2%</button>
+      </div>
+      <p class="hint" id="rateHint">2026년 12월 31일까지 지급분은 소득세 3% + 지방소득세 0.3% = <b>3.3%</b>입니다. 2027년 1월 1일 이후 지급분은 ‘2027년 이후 지급분 · 2.2%’를 선택하세요. 적용 기준은 일한 날이 아니라 <b>지급일</b>이며, 의료보건 용역·보험모집인·방문판매원·후원방문판매원·음료품 계약배달 판매원 등은 2027년에도 3.3%가 유지됩니다.</p>
+    </div>
 
     <div class="seg" role="group" aria-label="계산 방향 선택">
       <button type="button" class="seg-btn" id="tabGrossToNet" data-mode="g2n" aria-pressed="true">세전 → 실수령액</button>
@@ -350,9 +372,9 @@
         <div class="result-sub">세전 <b id="r1Gross">2,500,000원</b> − 원천징수 합계 <b id="r1TotalTax">82,500원</b></div>
         <table class="breakdown">
           <tbody>
-            <tr><th>소득세 <span class="basis-line">지급액 × 3%, 10원 미만 절사</span></th><td class="num" id="r1IncomeTax">75,000원</td></tr>
-            <tr><th>지방소득세 <span class="basis-line">소득세 × 10% (= 지급액 × 0.3%), 10원 미만 절사</span></th><td class="num" id="r1LocalTax">7,500원</td></tr>
-            <tr><th>원천징수 합계 <span class="basis-line">소득세 + 지방소득세 (약 3.3%)</span></th><td class="num" id="r1TotalTax2">82,500원</td></tr>
+            <tr><th>소득세 <span class="basis-line" id="r1IncomeBasis">지급액 × 3%, 10원 미만 절사</span></th><td class="num" id="r1IncomeTax">75,000원</td></tr>
+            <tr><th>지방소득세 <span class="basis-line" id="r1LocalBasis">소득세 × 10% (= 지급액 × 0.3%), 10원 미만 절사</span></th><td class="num" id="r1LocalTax">7,500원</td></tr>
+            <tr><th>원천징수 합계 <span class="basis-line" id="r1TotalBasis">소득세 + 지방소득세 (약 3.3%)</span></th><td class="num" id="r1TotalTax2">82,500원</td></tr>
           </tbody>
           <tfoot>
             <tr><th>실수령액</th><td class="num" id="r1Net2">2,417,500원</td></tr>
@@ -384,9 +406,9 @@
         <div class="result-sub">목표 실수령액 <b id="r2Target">2,000,000원</b> · 원천징수 합계 <b id="r2TotalTax">68,240원</b></div>
         <table class="breakdown">
           <tbody>
-            <tr><th>소득세 <span class="basis-line">세전 계약금액 × 3%, 10원 미만 절사</span></th><td class="num" id="r2IncomeTax">62,040원</td></tr>
-            <tr><th>지방소득세 <span class="basis-line">소득세 × 10%, 10원 미만 절사</span></th><td class="num" id="r2LocalTax">6,200원</td></tr>
-            <tr><th>원천징수 합계</th><td class="num" id="r2TotalTax2">68,240원</td></tr>
+            <tr><th>소득세 <span class="basis-line" id="r2IncomeBasis">세전 계약금액 × 3%, 10원 미만 절사</span></th><td class="num" id="r2IncomeTax">62,040원</td></tr>
+            <tr><th>지방소득세 <span class="basis-line" id="r2LocalBasis">소득세 × 10% (= 지급액 × 0.3%), 10원 미만 절사</span></th><td class="num" id="r2LocalTax">6,200원</td></tr>
+            <tr><th>원천징수 합계 <span class="basis-line" id="r2TotalBasis">소득세 + 지방소득세 (약 3.3%)</span></th><td class="num" id="r2TotalTax2">68,240원</td></tr>
           </tbody>
           <tfoot>
             <tr><th>세전 계약금액 − 원천징수 = 실수령액</th><td class="num" id="r2NetCheck">2,000,000원</td></tr>
@@ -396,13 +418,13 @@
       </div>
     </div>
 
-    <div class="callout"><b>3.3%는 미리 내는 세금입니다.</b> 원천징수된 세금은 다음 해 5월 종합소득세 신고에서 정산됩니다. 아래 ‘5월 종합소득세 참고 안내’에서 연간 소득 기준 예상 정산액을 확인해 보세요.</div>
+    <div class="callout"><b>원천징수는 미리 내는 세금입니다.</b> 선택한 세율(3.3% 또는 2.2%)로 떼는 원천징수세액은 다음 해 5월 종합소득세 신고에서 정산됩니다. 2027년 지급분(2.2%)은 2028년 5월 신고에서 정산돼요. 아래 ‘5월 종합소득세 참고 안내’에서 연간 소득 기준 예상 정산액을 확인해 보세요.</div>
   </section>
 
   <!-- ================================ 5월 종합소득세 참고 ================================ -->
   <section class="card" id="annual" aria-labelledby="annual-title">
     <h2 class="section-title" id="annual-title">5월 종합소득세 참고 안내</h2>
-    <p class="section-desc">연간 프리랜서·부업 소득을 입력하면 <strong>단순경비율</strong>과 <strong>기납부 3.3%</strong>를 비교해 5월 종합소득세에서 환급 또는 추가 납부가 얼마나 될지 추정해 볼 수 있습니다.</p>
+    <p class="section-desc">연간 프리랜서·부업 소득을 입력하면 <strong>단순경비율</strong>과 <strong>기납부 원천징수(선택한 세율 3.3% 또는 2.2%)</strong>를 비교해 5월 종합소득세에서 환급 또는 추가 납부가 얼마나 될지 추정해 볼 수 있습니다. 2027년 지급분(2.2%)은 2028년 5월 신고에서 정산됩니다.</p>
 
     <div class="field">
       <label class="label" for="aIncome">연간 예상 프리랜서·부업 소득 (세전, 연간)</label>
@@ -452,7 +474,7 @@
         <tr><th>산출세액 (종합소득세) <span class="basis-line" id="aOutRateBasis">과세표준 × 6%</span></th><td class="num" id="aOutIncomeTax">550,800원</td></tr>
         <tr><th>지방소득세 <span class="basis-line">산출세액 × 10%, 10원 미만 절사</span></th><td class="num" id="aOutLocalTax">55,080원</td></tr>
         <tr class="is-total"><th>예상 총 세액 <span class="basis-line">종합소득세 + 지방소득세</span></th><td class="num" id="aOutTotalTax">605,880원</td></tr>
-        <tr><th>기납부 원천징수세액 (3.3%) <span class="basis-line" id="aOutPaidBasis">연간 소득 × 3.3% 근사치</span></th><td class="num" id="aOutPaid">990,000원</td></tr>
+        <tr><th>기납부 원천징수세액 <span id="aOutPaidRate">(3.3%)</span> <span class="basis-line" id="aOutPaidBasis">연간 소득 × 3.3% 근사치</span></th><td class="num" id="aOutPaid">990,000원</td></tr>
       </tbody>
       <tfoot>
         <tr><th>정산 예상 <span class="basis-line">기납부 − 예상 총 세액 (양수면 환급, 음수면 추가 납부)</span></th><td class="num" id="aOutSettlement">384,120원 환급</td></tr>
@@ -460,7 +482,7 @@
       </tfoot>
     </table>
 
-    <div class="callout"><b>꼭 확인하세요 — 참고용 추정치입니다.</b> 이 계산은 <b>단순경비율 + 본인 기본공제(150만 원)만</b> 반영한 아주 단순한 추정입니다. 실제 종합소득세는 ① 실제 경비(장부 작성) 또는 기준경비율 적용 여부, ② 업종별 단순경비율, ③ 국민연금·건강보험료, 노란우산공제 등 소득공제, ④ 자녀·연금저축 등 세액공제, ⑤ 근로소득 등 다른 소득과의 합산 여부, ⑥ 가산세·감면 등에 따라 <b>세액이 크게 달라질 수 있습니다</b>. 신고 전 홈택스 또는 세무 전문가의 확인을 권장합니다.</div>
+    <div class="callout"><b>꼭 확인하세요 — 참고용 추정치입니다.</b> 이 계산은 <b>단순경비율 + 본인 기본공제(150만 원)만</b> 반영한 아주 단순한 추정입니다. 실제 종합소득세는 ① 실제 경비(장부 작성) 또는 기준경비율 적용 여부, ② 업종별 단순경비율, ③ 국민연금·건강보험료, 노란우산공제 등 소득공제, ④ 자녀·연금저축 등 세액공제, ⑤ 근로소득 등 다른 소득과의 합산 여부, ⑥ 가산세·감면 등에 따라 <b>세액이 크게 달라질 수 있습니다</b>. 신고 전 홈택스 또는 세무 전문가의 확인을 권장합니다. 2027년 1월 1일 이후 지급분(2.2% 원천징수)은 2028년 5월 종합소득세 신고에서 정산됩니다.</div>
   </section>
 
   <!-- ================================ 계산 공식 ================================ -->
@@ -469,18 +491,21 @@
     <p class="section-desc">적용한 공식과 근거입니다. 모든 금액은 지급 1건 기준입니다.</p>
 
     <div class="formula-box">
-      <b>① 3.3% 원천징수 (세전 → 실수령액)</b>
-      <span class="fx">소득세 = floor10(지급액 × 3%)</span>
-      <span class="fx">지방소득세 = floor10(소득세 × 10%)  (= 지급액 × 0.3%)</span>
+      <b>① 원천징수 (세전 → 실수령액)</b>
+      <span class="fx">소득세 = floor10(지급액 × 소득세율)</span>
+      <span class="fx">지방소득세 = floor10(소득세 × 10%)</span>
       <span class="fx">원천징수 합계 = 소득세 + 지방소득세</span>
       <span class="fx">실수령액 = 지급액 − 원천징수 합계</span>
-      <p>floor10은 10원 미만을 버리는 계산입니다. 소득세율은 소득세법 제129조 제1항 제3호(원천징수대상 사업소득 3%), 지방소득세는 지방세법 제103조의13(소득세의 10% 특별징수), 10원 미만 절사는 국고금 관리법 제47조에 따릅니다.</p>
+      <p><b>2026년 12월 31일까지 지급분</b> — 소득세 3% + 지방소득세 0.3% = <b>3.3%</b><br>
+      <b>2027년 1월 1일 이후 지급분</b> — 소득세 2% + 지방소득세 0.2% = <b>2.2%</b> (소득세법 제129조 제1항 제3호, 법률 제22151호, 2026. 12. 22. 공포·2027. 1. 1. 시행, 부칙 제16조에 따라 시행 이후 지급분부터 적용)<br>
+      <b>3.3% 유지</b> — 의료보건 용역(대통령령으로 정하는 범위), 보험모집인, 방문판매원·후원방문판매원, 음료품 계약배달 판매원 등</p>
+      <p>floor10은 10원 미만을 버리는 계산입니다. 지방소득세는 지방세법 제103조의13(소득세의 10% 특별징수), 10원 미만 절사는 국고금 관리법 제47조에 따릅니다. 세율은 일한 날이 아니라 지급일을 기준으로 적용합니다.</p>
     </div>
 
     <div class="formula-box">
       <b>② 실수령액 → 세전 금액 역산</b>
       <span class="fx">목표 실수령액을 만족하는 가장 작은 세전 금액을 탐색</span>
-      <p>10원 미만 절사 때문에 실수령액과 세전 금액의 관계가 일정한 비율(÷0.967)로 떨어지지 않습니다. 그래서 목표 실수령액 근처의 세전 후보를 1원 단위로 다시 계산해, 목표와 정확히 같아지는 가장 작은 세전 금액을 찾습니다. 정확히 맞는 금액이 없으면 가장 가까운 금액과 차이를 알려드립니다.</p>
+      <p>10원 미만 절사 때문에 실수령액과 세전 금액의 관계가 일정한 비율(3.3%면 ÷0.967, 2.2%면 ÷0.978)로 떨어지지 않습니다. 그래서 목표 실수령액 근처의 세전 후보를 1원 단위로 다시 계산해, 목표와 정확히 같아지는 가장 작은 세전 금액을 찾습니다. 정확히 맞는 금액이 없으면 가장 가까운 금액과 차이를 알려드립니다.</p>
     </div>
 
     <div class="formula-box">
@@ -490,8 +515,8 @@
       <span class="fx">과세표준 = max(0, 사업소득금액 − 150만 원)</span>
       <span class="fx">산출세액 = 과세표준 × 기본세율 − 누진공제</span>
       <span class="fx">지방소득세 = floor10(산출세액 × 10%)</span>
-      <span class="fx">정산 예상 = 기납부 3.3% − (산출세액 + 지방소득세)</span>
-      <p>기본세율은 2026년 귀속 종합소득세 기준으로 1,400만 원 이하 6%, 5,000만 원 이하 15%(누진공제 126만 원), 8,800만 원 이하 24%(576만 원), 1억 5,000만 원 이하 35%(1,544만 원), 3억 원 이하 38%(1,994만 원), 5억 원 이하 40%(2,594만 원), 10억 원 이하 42%(3,594만 원), 10억 원 초과 45%(6,594만 원)입니다.</p>
+      <span class="fx">정산 예상 = 기납부 원천징수 − (산출세액 + 지방소득세)</span>
+      <p>기납부 원천징수는 연간 소득에 선택한 세율(3.3% 또는 2.2%)을 적용한 근사치입니다. 기본세율은 2026년 귀속 종합소득세 기준으로 1,400만 원 이하 6%, 5,000만 원 이하 15%(누진공제 126만 원), 8,800만 원 이하 24%(576만 원), 1억 5,000만 원 이하 35%(1,544만 원), 3억 원 이하 38%(1,994만 원), 5억 원 이하 40%(2,594만 원), 10억 원 이하 42%(3,594만 원), 10억 원 초과 45%(6,594만 원)입니다.</p>
     </div>
   </section>
 
@@ -500,18 +525,32 @@
     <h2 class="section-title" id="example-title">계산 예시</h2>
     <p class="section-desc">대표적인 금액으로 직접 확인해 보세요.</p>
 
-    <h3 class="sub-title">예시 1 · 세전 2,500,000원을 받기로 했다면</h3>
+    <h3 class="sub-title">예시 1 · 2026년 지급 세전 2,500,000원 (3.3%)</h3>
     <ul class="rules">
       <li>소득세 = 2,500,000 × 3% = <b>75,000원</b></li>
       <li>지방소득세 = 75,000 × 10% = <b>7,500원</b></li>
       <li>원천징수 합계 82,500원 → <b>실수령액 2,417,500원</b></li>
     </ul>
 
-    <h3 class="sub-title">예시 2 · 실수령 2,000,000원을 받고 싶다면</h3>
+    <h3 class="sub-title">예시 1-2 · 2027년 지급 세전 2,500,000원 (2.2%)</h3>
+    <ul class="rules">
+      <li>소득세 = 2,500,000 × 2% = <b>50,000원</b></li>
+      <li>지방소득세 = 50,000 × 10% = <b>5,000원</b></li>
+      <li>원천징수 합계 55,000원 → <b>실수령액 2,445,000원</b> (3.3%일 때보다 27,500원 더 받음)</li>
+    </ul>
+
+    <h3 class="sub-title">예시 2 · 실수령 2,000,000원을 받고 싶다면 (3.3%)</h3>
     <ul class="rules">
       <li>가장 작은 세전 금액은 <b>2,068,240원</b></li>
       <li>소득세 62,040원 + 지방소득세 6,200원 = 68,240원 원천징수 → 실수령 2,000,000원</li>
       <li>단순히 2,000,000 ÷ 0.967로 계산한 2,068,252원보다 12원 적습니다. (10원 미만 절사 때문)</li>
+    </ul>
+
+    <h3 class="sub-title">예시 2-2 · 실수령 2,000,000원을 받고 싶다면 (2.2%)</h3>
+    <ul class="rules">
+      <li>가장 작은 세전 금액은 <b>2,044,970원</b></li>
+      <li>소득세 40,890원 + 지방소득세 4,080원 = 44,970원 원천징수 → 실수령 2,000,000원</li>
+      <li>단순히 2,000,000 ÷ 0.978로 계산한 2,044,990원보다 20원 적습니다. (10원 미만 절사 때문)</li>
     </ul>
 
     <h3 class="sub-title">예시 3 · 연간 프리랜서 소득 30,000,000원 (소프트웨어 프리랜서, 단순경비율 64.4%)</h3>
@@ -519,7 +558,8 @@
       <li>필요경비 19,320,000원 → 사업소득금액 10,680,000원</li>
       <li>기본공제 1,500,000원 차감 → 과세표준 9,180,000원</li>
       <li>산출세액 550,800원 + 지방소득세 55,080원 = <b>예상 총 세액 605,880원</b></li>
-      <li>기납부 3.3% 원천징수 약 990,000원과 비교하면 <b>약 384,120원 환급 예상</b></li>
+      <li>2026년 지급분(3.3%): 기납부 3.3% 원천징수 약 990,000원과 비교하면 <b>약 384,120원 환급 예상</b></li>
+      <li>2027년 지급분(2.2%): 기납부 2.2% 원천징수 약 660,000원과 비교하면 <b>약 54,120원 환급 예상</b> — 최종 세액은 그대로이므로 환급이 330,000원 줄어듭니다.</li>
     </ul>
     <p class="result-note"><strong>참고</strong> — 예시 3은 본인 기본공제만 반영한 단순 추정입니다. 국민연금·건강보험료, 노란우산공제, 연금저축·자녀 세액공제 등이 있으면 실제 세액은 더 줄어들 수 있고, 다른 소득이 합산되면 늘어날 수 있습니다.</p>
   </section>
@@ -527,9 +567,11 @@
   <!-- ================================ 적용 기준 ================================ -->
   <section class="card" id="basis" aria-labelledby="basis-title">
     <h2 class="section-title" id="basis-title">적용 기준 및 참고 사항</h2>
-    <p class="basis-meta">기준일 2026. 12. 16. · 이 계산기는 참고용 추정 도구입니다.</p>
+    <p class="basis-meta">기준일 2026. 12. 26. · 이 계산기는 참고용 추정 도구입니다.</p>
     <ul class="rules">
       <li><b>원천징수 대상</b> — 계속·반복적으로 제공하는 인적용역의 대가(사업소득)에 적용합니다. 사업자등록 후 세금계산서를 발행하는 거래, 일시적 강연료·원고료 같은 기타소득(8.8%)에는 이 계산기가 맞지 않을 수 있습니다.</li>
+      <li><b>세율(지급일 기준)</b> — 소득세법 제129조 제1항 제3호(법률 제22151호, 2026. 12. 22. 공포, 2027. 1. 1. 시행)와 같은 법 부칙 제16조에 따라, <b>2027년 1월 1일 이후 지급분</b>부터 일반 인적용역 사업소득의 원천징수세율은 소득세 2% + 지방소득세 0.2% = <b>2.2%</b>입니다. <b>2026년 12월 31일까지 지급분</b>은 소득세 3% + 지방소득세 0.3%의 3.3%입니다. 일한 날이 아니라 대금을 지급한 날(지급일)을 기준으로 합니다.</li>
+      <li><b>3.3%가 유지되는 경우</b> — 2027년 이후 지급분이라도 대통령령으로 정하는 <b>의료보건 용역</b>, <b>보험모집인</b>, <b>방문판매원·후원방문판매원</b>, <b>음료품 계약배달 판매원</b> 등 개정 조문이 예외로 둔 소득은 종전의 3.3%(소득세 3% + 지방소득세 0.3%)가 유지됩니다. 의료보건 용역의 세부 범위 등은 시행령과 국세청 안내를 확인하세요.</li>
       <li><b>절사</b> — 소득세와 지방소득세 각각 10원 미만을 버립니다. 지급 1건마다 따로 계산하므로, 여러 번 나눠 받으면 합계가 달라질 수 있습니다.</li>
       <li><b>단순경비율</b> — 국세청이 매년 고시하는 업종별 경비율입니다. 목록의 비율은 <b>2025년 귀속 고시(국세청고시 제2026-14호, 2026. 3. 30.)</b> 기준이며, 2026년 귀속(2027년 5월 신고) 비율은 달라질 수 있습니다. 적용 대상은 해당 연도 신규 사업자이거나 직전 연도 수입금액이 업종별 기준 미만인 사업자입니다.</li>
       <li><b>공제</b> — 종합소득세 참고 계산에는 본인 기본공제 150만 원만 반영했습니다. 국민연금·건강보험료, 노란우산공제, 주택자금, 자녀·연금저축 세액공제, 근로소득 합산 등은 반영하지 않았습니다.</li>
@@ -539,7 +581,8 @@
 
     <h3 class="sub-title">참고 자료</h3>
     <ol class="sources">
-      <li>국가법령정보센터 — 소득세법 제129조(원천징수세율)·제55조(세율), 지방세법 제103조의13, 국고금 관리법 제47조: <a href="https://www.law.go.kr" target="_blank" rel="noopener">www.law.go.kr</a></li>
+      <li>국가법령정보센터 — 소득세법 제129조(원천징수세율, 법률 제22151호 부칙 제16조)·제55조(세율), 지방세법 제103조의13, 국고금 관리법 제47조: <a href="https://www.law.go.kr" target="_blank" rel="noopener">www.law.go.kr</a></li>
+      <li>국세청 — 인적용역 원천징수 안내(원천징수세율, 의료보건 용역 등 3% 유지 대상): <a href="https://www.nts.go.kr" target="_blank" rel="noopener">www.nts.go.kr</a></li>
       <li>국세청 — 2025년 귀속 기준경비율·단순경비율 고시(국세청고시 제2026-14호): <a href="https://www.nts.go.kr" target="_blank" rel="noopener">www.nts.go.kr</a></li>
       <li>국세청 홈택스 — 종합소득세 신고·원천징수 안내: <a href="https://www.hometax.go.kr" target="_blank" rel="noopener">www.hometax.go.kr</a></li>
     </ol>
@@ -548,21 +591,29 @@
   <!-- ================================ FAQ ================================ -->
   <section class="card" id="faq" aria-labelledby="faq-title">
     <h2 class="section-title" id="faq-title">자주 묻는 질문 (FAQ)</h2>
-    <p class="section-desc">프리랜서 3.3%와 종합소득세에 대해 가장 많이 묻는 질문 4가지입니다.</p>
+    <p class="section-desc">프리랜서 원천징수(3.3%·2.2%)와 종합소득세에 대해 가장 많이 묻는 질문 5가지입니다.</p>
 
     <details class="faq-item">
-      <summary>프리랜서 3.3% 원천징수는 어떻게 계산되나요?</summary>
+      <summary>프리랜서 3.3%·2.2% 원천징수는 어떻게 계산되나요?</summary>
       <div class="faq-body">
-        <p>지급액의 3%를 소득세로, 그 소득세의 10%(지급액의 0.3%)를 지방소득세로 뗍니다. 각 세액은 10원 미만을 버립니다. 예를 들어 세전 2,500,000원이면 소득세 75,000원, 지방소득세 7,500원, 합계 82,500원을 원천징수하고 실수령액은 2,417,500원입니다.</p>
-        <p>근거는 소득세법 제129조 제1항 제3호(원천징수대상 사업소득 3%), 지방세법 제103조의13(소득세의 10% 특별징수), 국고금 관리법 제47조(10원 미만 절사)입니다. 소득세가 1,000원 미만이어도 계속·반복하는 인적용역은 원천징수 대상입니다.</p>
+        <p>2026년 12월 31일까지 지급분은 지급액의 3%를 소득세로, 그 소득세의 10%(지급액의 0.3%)를 지방소득세로 떼어 합계 <strong>3.3%</strong>입니다. 2027년 1월 1일 이후 지급분은 소득세 2% + 지방소득세 0.2% = <strong>2.2%</strong>입니다. 각 세액은 10원 미만을 버립니다. 예를 들어 세전 2,500,000원이면 3.3%는 소득세 75,000원, 지방소득세 7,500원, 합계 82,500원(실수령 2,417,500원)이고, 2.2%는 소득세 50,000원, 지방소득세 5,000원, 합계 55,000원(실수령 2,445,000원)입니다.</p>
+        <p>근거는 소득세법 제129조 제1항 제3호(법률 제22151호, 2026. 12. 22. 공포, 2027. 1. 1. 시행, 부칙 제16조), 지방세법 제103조의13(소득세의 10% 특별징수), 국고금 관리법 제47조(10원 미만 절사)입니다. 소득세가 1,000원 미만이어도 계속·반복하는 인적용역은 원천징수 대상입니다.</p>
       </div>
     </details>
 
     <details class="faq-item">
-      <summary>3.3%를 떼면 세금이 끝나나요?</summary>
+      <summary>3.3%·2.2%를 떼면 세금이 끝나나요?</summary>
       <div class="faq-body">
-        <p>아닙니다. 3.3% 원천징수는 <strong>미리 내는 세금</strong>입니다. 다음 해 5월 종합소득세 신고 때 1년 소득 전체를 기준으로 다시 계산해 필요경비와 소득공제·세액공제를 반영합니다.</p>
-        <p>그래서 원천징수한 세금이 최종 세액보다 많으면 <strong>환급</strong>받고, 적으면 <strong>추가 납부</strong>합니다. 경비가 거의 없는 프리랜서는 단순경비율만으로도 상당액을 돌려받는 경우가 많지만, 다른 소득이 많거나 공제가 적으면 더 낼 수도 있습니다.</p>
+        <p>아닙니다. 3.3% 또는 2.2% 원천징수는 <strong>미리 내는 세금</strong>입니다. 다음 해 5월 종합소득세 신고 때 1년 소득 전체를 기준으로 다시 계산해 필요경비와 소득공제·세액공제를 반영합니다.</p>
+        <p>그래서 원천징수한 세금이 최종 세액보다 많으면 <strong>환급</strong>받고, 적으면 <strong>추가 납부</strong>합니다. 2027년 지급분은 2.2%만 미리 떼므로, 최종 세액이 같다면 3.3%였을 때보다 환급은 줄고 추가 납부는 늘어납니다. 경비가 거의 없는 프리랜서는 단순경비율만으로도 상당액을 돌려받는 경우가 많지만, 다른 소득이 많거나 공제가 적으면 더 낼 수도 있습니다.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>2027년 이후에는 어떤 소득이 2.2%이고, 어떤 소득이 3.3%인가요?</summary>
+      <div class="faq-body">
+        <p>2027년 1월 1일 이후 지급분부터 강사·작가·번역·디자인·개발·촬영·배달라이더 같은 계속·반복적 인적용역 사업소득은 <strong>2.2%</strong>가 적용됩니다. 반면 <strong>의료보건 용역</strong>(대통령령으로 정하는 범위), <strong>보험모집인</strong>, <strong>방문판매원·후원방문판매원</strong>, <strong>음료품 계약배달 판매원</strong> 등은 2027년에도 <strong>3.3%</strong>가 유지됩니다.</p>
+        <p>기준은 일한 날이 아니라 대금을 지급받은 날(지급일)입니다. 2026년 12월에 일했어도 2027년 1월 1일 이후 받으면 2.2%, 2027년에 할 일이라도 2026년 12월 31일까지 받으면 3.3%입니다.</p>
       </div>
     </details>
 
@@ -575,9 +626,9 @@
     </details>
 
     <details class="faq-item">
-      <summary>프리랜서 3.3%와 기타소득 8.8%는 어떻게 다른가요?</summary>
+      <summary>프리랜서 3.3%·2.2%와 기타소득 8.8%는 어떻게 다른가요?</summary>
       <div class="faq-body">
-        <p>계속·반복적으로 제공하는 인적용역(디자인·개발·번역·강의 등)의 대가는 <strong>사업소득</strong>으로 원천징수세율 3% + 지방소득세 0.3% = <strong>3.3%</strong>를 적용합니다. 반면 일시적인 강연료·원고료·자문료 등은 <strong>기타소득</strong>으로 8.8%(소득세 8% + 지방소득세 0.8%)가 적용될 수 있습니다.</p>
+        <p>계속·반복적으로 제공하는 인적용역(디자인·개발·번역·강의 등)의 대가는 <strong>사업소득</strong>으로, 2026년 지급분은 원천징수세율 3% + 지방소득세 0.3% = <strong>3.3%</strong>, 2027년 1월 1일 이후 지급분은 2% + 0.2% = <strong>2.2%</strong>를 적용합니다. 반면 일시적인 강연료·원고료·자문료 등은 <strong>기타소득</strong>으로 8.8%(소득세 8% + 지방소득세 0.8%)가 적용될 수 있습니다.</p>
         <p>어느 소득으로 처리됐는지는 지급명세서·원천징수영수증의 ‘소득 구분’에서 확인하세요. 실제로는 회사의 지휘·감독을 받으며 일했는데 3.3%를 뗐다면 근로자에 해당하는지에 따라 퇴직금·주휴수당 등 권리가 달라질 수 있으니 세금과 별개로 확인이 필요합니다.</p>
       </div>
     </details>
@@ -595,23 +646,33 @@
       <a href="mailto:dinoeh25@gmail.com">문의</a>
       <a href="/salary/">실수령액 계산기</a>
       <a href="/jeonse-wolse/">전월세 계산기</a>
-      <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+      <a href="/freelancer-tax/">프리랜서 3.3%·2.2% 계산기</a>
       <a href="/severance/">퇴직금 계산기</a>
       <a href="/unemployment/">실업급여 계산기</a>
     </div>
-    <p><strong>면책 안내</strong> — 이 페이지의 계산 결과는 2026년 12월 16일 기준 공개된 법령·고시 등을 바탕으로 한 참고용 추정치이며, 법적·세무적 효력이 없습니다. 실제 원천징수세액과 종합소득세는 지급명세서·홈택스 고지와 세무 전문가 상담을 확인하세요.</p>
-    <p>© 2026 알짜 금융 계산기 · 프리랜서 3.3% 계산기 · <a href="#top">맨 위로 ↑</a></p>
+    <p><strong>면책 안내</strong> — 이 페이지의 계산 결과는 2026년 12월 26일 기준 공개된 법령·고시 등을 바탕으로 한 참고용 추정치이며, 법적·세무적 효력이 없습니다. 실제 원천징수세액과 종합소득세는 지급명세서·홈택스 고지와 세무 전문가 상담을 확인하세요.</p>
+    <p>© 2026 알짜 금융 계산기 · 프리랜서 3.3%·2.2% 계산기 · <a href="#top">맨 위로 ↑</a></p>
   </footer>
 </main>
 
 <!-- ============================ 계산 엔진 (DOM 비의존) ============================ -->
 <script id="ft-engine">
 /* ==========================================================================
-   프리랜서 3.3% 원천징수 · 종합소득세 참고 계산 엔진 (DOM 비의존 · 단위 테스트 가능)
-   기준일: 2026-12-16
+   프리랜서 3.3%·2.2% 원천징수 · 종합소득세 참고 계산 엔진 (DOM 비의존 · 단위 테스트 가능)
+   기준일: 2026-12-26
+   - 2026년 12월 31일까지 지급분 / 3.3% 유지 업종: 소득세 3% + 지방소득세 0.3% = 3.3%
+   - 2027년 1월 1일 이후 지급분: 소득세 2% + 지방소득세 0.2% = 2.2%
+     (소득세법 제129조 제1항 제3호, 법률 제22151호, 2026. 12. 22. 공포, 2027. 1. 1. 시행, 부칙 제16조)
    ========================================================================== */
 var FT = (function () {
   'use strict';
+
+  /* 원천징수세율 설정 — '2026'은 3.3%(종전 세율·예외 업종), '2027'은 2.2% */
+  var RATES = {
+    '2026': { key: '2026', label: '2026년 지급분', incomeRate: 0.03, localOfIncome: 0.1, pct: 3.3, incomePct: '3', localPct: '0.3' },
+    '2027': { key: '2027', label: '2027년 이후 지급분', incomeRate: 0.02, localOfIncome: 0.1, pct: 2.2, incomePct: '2', localPct: '0.2' }
+  };
+  var DEFAULT_RATE = '2026'; /* 인자를 주지 않으면 종전 3.3% (기존 호출 호환) */
 
   /* 종합소득세 기본세율 (소득세법 제55조, 2026년 귀속) */
   var BRACKETS = [
@@ -646,19 +707,33 @@ var FT = (function () {
     v = Number(v);
     return isFinite(v) && v > 0 ? v : 0;
   }
+  function getRate(rate) {
+    if (rate == null || rate === '') return RATES[DEFAULT_RATE];
+    if (typeof rate === 'object' && rate.key && RATES[rate.key]) return RATES[rate.key];
+    var s = String(rate).toLowerCase().replace(/%/g, '').trim();
+    if (s === '2027' || s === '2.2') return RATES['2027'];
+    if (s === '2026' || s === '3.3') return RATES['2026'];
+    return RATES[DEFAULT_RATE];
+  }
 
-  /* 세전 금액 1건에 대한 3.3% 원천징수 계산 */
-  function withhold(gross) {
+  /*
+   * 세전 금액 1건에 대한 원천징수 계산
+   * rate: '2027'(2.2%), '2026'(3.3%), 2.2, 3.3 — 생략하면 3.3%
+   */
+  function withhold(gross, rate) {
+    var cfg = getRate(rate);
     var g = Math.max(0, Math.round(pos(gross)));
-    var incomeTax = floor10(g * 0.03);       /* 소득세 3% (소득세법 §129①3) */
-    var localTax = floor10(incomeTax * 0.1);  /* 지방소득세 = 소득세의 10% (지방세법 §103의13) */
+    var incomeTax = floor10(g * cfg.incomeRate);          /* 소득세 3% / 2% (소득세법 §129①3) */
+    var localTax = floor10(incomeTax * cfg.localOfIncome); /* 지방소득세 = 소득세의 10% (지방세법 §103의13) */
     var totalTax = incomeTax + localTax;
     return {
       gross: g,
       incomeTax: incomeTax,
       localTax: localTax,
       totalTax: totalTax,
-      net: g - totalTax
+      net: g - totalTax,
+      rate: cfg.key,
+      ratePct: cfg.pct
     };
   }
 
@@ -667,21 +742,22 @@ var FT = (function () {
    * 10원 미만 절사 때문에 실수령액이 정확히 같은 세전 금액이 여러 개 있거나 아예 없을 수 있다.
    * 정확히 맞는 금액이 있으면 가장 작은 금액을, 없으면 가장 가까운 금액을 반환한다.
    */
-  function grossFromNet(targetNet) {
+  function grossFromNet(targetNet, rate) {
+    var cfg = getRate(rate);
     var target = Math.max(0, Math.round(pos(targetNet)));
     if (target === 0) {
-      var z = withhold(0);
+      var z = withhold(0, cfg.key);
       z.target = 0; z.exact = true; z.diff = 0;
       return z;
     }
-    var base = Math.round(target / 0.967);
+    var base = Math.round(target / ((100 - cfg.pct) / 100));
     var from = Math.max(0, base - 600);
     var to = base + 600;
 
     var exact = null;
     var best = null, bestDiff = Infinity;
     for (var g = from; g <= to; g++) {
-      var r = withhold(g);
+      var r = withhold(g, cfg.key);
       var d = r.net - target;
       if (d === 0 && exact === null) exact = r; /* g가 증가하므로 첫 일치가 가장 작은 금액 */
       var ad = Math.abs(d);
@@ -715,10 +791,11 @@ var FT = (function () {
   }
 
   /*
-   * input: { annualIncome(연간 세전 소득), expenseRate(단순경비율 %), deduction(소득공제, 미입력 시 150만 원) }
+   * input: { annualIncome(연간 세전 소득), expenseRate(단순경비율 %), deduction(소득공제, 미입력 시 150만 원), rate('2026'|'2027', 미입력 시 3.3%) }
    */
   function calcAnnual(input) {
     input = input || {};
+    var cfg = getRate(input.rate);
     var income = Math.max(0, Math.round(pos(input.annualIncome)));
     var expenseRate = Math.min(100, Math.max(0, Number(input.expenseRate) || 0));
     var deduction = Math.max(0, Math.round(input.deduction == null ? BASIC_DEDUCTION : pos(input.deduction)));
@@ -731,8 +808,8 @@ var FT = (function () {
     var localTax = floor10(incomeTax * 0.1);
     var totalTax = incomeTax + localTax;
 
-    var paid = withhold(income).totalTax; /* 연간 소득에 3.3%를 적용한 기납부세액 근사치 */
-    var settlement = paid - totalTax;     /* > 0 환급, < 0 추가 납부 */
+    var paid = withhold(income, cfg.key).totalTax; /* 연간 소득에 선택한 세율(3.3% 또는 2.2%)을 적용한 기납부세액 근사치 */
+    var settlement = paid - totalTax;              /* > 0 환급, < 0 추가 납부 */
 
     return {
       annualIncome: income,
@@ -746,6 +823,8 @@ var FT = (function () {
       localTax: localTax,
       totalTax: totalTax,
       paid: paid,
+      rate: cfg.key,
+      ratePct: cfg.pct,
       settlement: settlement,
       refund: settlement > 0,
       due: settlement < 0,
@@ -754,9 +833,12 @@ var FT = (function () {
   }
 
   return {
+    RATES: RATES,
+    DEFAULT_RATE: DEFAULT_RATE,
     BRACKETS: BRACKETS,
     SIMPLE_RATES: SIMPLE_RATES,
     BASIC_DEDUCTION: BASIC_DEDUCTION,
+    getRate: getRate,
     floor10: floor10,
     withhold: withhold,
     grossFromNet: grossFromNet,
@@ -765,6 +847,7 @@ var FT = (function () {
     calcAnnual: calcAnnual
   };
 })();
+
 </script>
 
 <!-- ================================ UI 스크립트 ================================ -->
@@ -782,10 +865,63 @@ var FT = (function () {
   function trim0(s) { return String(s).replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''); }
   function fmtPct(x) { return trim0((Math.round(x * 100) / 100).toFixed(2)) + '%'; }
 
-  var state = { mode: 'g2n', gross: 2500000, netTarget: 2000000, annualIncome: 30000000, expenseRate: 64.4 };
+  var state = { mode: 'g2n', rateKey: '2026', gross: 2500000, netTarget: 2000000, annualIncome: 30000000, expenseRate: 64.4 };
 
   var grossInput = $('grossInput'), netInput = $('netInput'), aIncome = $('aIncome'),
       aRate = $('aRate'), aRateSelect = $('aRateSelect');
+
+  /* ---------- 세율 선택 (지급일 기준) ---------- */
+  function dateDefaultRateKey() {
+    /* 2027년 1월 1일(기기 기준)부터는 2.2%를 기본으로 보여 준다. */
+    return (new Date()).getFullYear() >= 2027 ? '2027' : '2026';
+  }
+  function queryRateKey() {
+    try {
+      var q = new URLSearchParams(window.location.search).get('rate');
+      if (!q) return null;
+      var s = String(q).toLowerCase().replace(/%/g, '').trim();
+      if (s === '2027' || s === '2.2') return '2027';
+      if (s === '2026' || s === '3.3') return '2026';
+    } catch (e) {}
+    return null;
+  }
+  function rateHintHtml(key) {
+    if (key === '2027') {
+      return '2027년 1월 1일 이후 지급분부터 소득세 2% + 지방소득세 0.2% = <b>2.2%</b>가 적용됩니다(소득세법 제129조 제1항 제3호, 부칙 제16조). 적용 기준은 일한 날이 아니라 <b>지급일</b>입니다. 의료보건 용역·보험모집인·방문판매원·후원방문판매원·음료품 계약배달 판매원 등은 2027년에도 3.3%이니 ‘2026년 지급분 · 3.3%’를 선택하세요.';
+    }
+    return '2026년 12월 31일까지 지급분은 소득세 3% + 지방소득세 0.3% = <b>3.3%</b>입니다. 2027년 1월 1일 이후 지급분은 ‘2027년 이후 지급분 · 2.2%’를 선택하세요. 적용 기준은 일한 날이 아니라 <b>지급일</b>이며, 의료보건 용역·보험모집인·방문판매원·후원방문판매원·음료품 계약배달 판매원 등은 2027년에도 3.3%가 유지됩니다.';
+  }
+  function applyRateLabels(cfg) {
+    $('r1IncomeBasis').textContent = '지급액 × ' + cfg.incomePct + '%, 10원 미만 절사';
+    $('r1LocalBasis').textContent = '소득세 × 10% (= 지급액 × ' + cfg.localPct + '%), 10원 미만 절사';
+    $('r1TotalBasis').textContent = '소득세 + 지방소득세 (약 ' + cfg.pct + '%)';
+    $('r2IncomeBasis').textContent = '세전 계약금액 × ' + cfg.incomePct + '%, 10원 미만 절사';
+    $('r2LocalBasis').textContent = '소득세 × 10% (= 지급액 × ' + cfg.localPct + '%), 10원 미만 절사';
+    $('r2TotalBasis').textContent = '소득세 + 지방소득세 (약 ' + cfg.pct + '%)';
+    $('aOutPaidRate').textContent = '(' + cfg.pct + '%)';
+    $('aOutPaidBasis').textContent = '연간 소득 × ' + cfg.pct + '% 근사치';
+  }
+  function setRate(key, syncUrl) {
+    state.rateKey = FT.getRate(key).key;
+    var cfg = FT.getRate(state.rateKey);
+    $('rateBtn2026').setAttribute('aria-pressed', state.rateKey === '2026' ? 'true' : 'false');
+    $('rateBtn2027').setAttribute('aria-pressed', state.rateKey === '2027' ? 'true' : 'false');
+    $('rateHint').innerHTML = rateHintHtml(state.rateKey);
+    applyRateLabels(cfg);
+    renderG2N();
+    renderN2G();
+    renderAnnual();
+    if (syncUrl) {
+      try {
+        var url = new URL(window.location.href);
+        if (state.rateKey === dateDefaultRateKey()) url.searchParams.delete('rate');
+        else url.searchParams.set('rate', String(cfg.pct));
+        window.history.replaceState(null, '', url.toString());
+      } catch (e) {}
+    }
+  }
+  $('rateBtn2026').addEventListener('click', function () { setRate('2026', true); });
+  $('rateBtn2027').addEventListener('click', function () { setRate('2027', true); });
 
   function fmtInputAmount(input) {
     var v = parseAmount(input.value);
@@ -806,7 +942,7 @@ var FT = (function () {
 
   /* ---------- 세전 → 실수령액 ---------- */
   function renderG2N() {
-    var r = FT.withhold(state.gross);
+    var r = FT.withhold(state.gross, state.rateKey);
     $('r1Net').textContent = fmtNum(r.net);
     $('r1Gross').textContent = fmtWon(r.gross);
     $('r1TotalTax').textContent = fmtWon(r.totalTax);
@@ -818,7 +954,7 @@ var FT = (function () {
 
   /* ---------- 실수령액 → 세전 역산 ---------- */
   function renderN2G() {
-    var r = FT.grossFromNet(state.netTarget);
+    var r = FT.grossFromNet(state.netTarget, state.rateKey);
     $('r2Gross').textContent = fmtNum(r.gross);
     $('r2Target').textContent = fmtWon(r.target);
     $('r2TotalTax').textContent = fmtWon(r.totalTax);
@@ -838,7 +974,7 @@ var FT = (function () {
 
   /* ---------- 5월 종합소득세 참고 ---------- */
   function renderAnnual() {
-    var r = FT.calcAnnual({ annualIncome: state.annualIncome, expenseRate: state.expenseRate, deduction: FT.BASIC_DEDUCTION });
+    var r = FT.calcAnnual({ annualIncome: state.annualIncome, expenseRate: state.expenseRate, deduction: FT.BASIC_DEDUCTION, rate: state.rateKey });
     $('aOutIncome').textContent = fmtWon(r.annualIncome);
     $('aOutExpenseBasis').textContent = '연간 소득 × 단순경비율 ' + trim0(String(r.expenseRate)) + '%';
     $('aOutExpense').textContent = fmtWon(r.expense);
@@ -869,7 +1005,7 @@ var FT = (function () {
       $('aSettlement').textContent = '환급·추가 납부 없음 (0원)';
       $('aOutSettlement').textContent = '0원';
     }
-    $('aSettlementSub').textContent = '기납부 3.3% 원천징수 ' + fmtWon(r.paid) + ' − 예상 총 세액 ' + fmtWon(r.totalTax);
+    $('aSettlementSub').textContent = '기납부 ' + FT.getRate(state.rateKey).pct + '% 원천징수 ' + fmtWon(r.paid) + ' − 예상 총 세액 ' + fmtWon(r.totalTax);
   }
 
   /* ---------- 이벤트 ---------- */
@@ -922,10 +1058,11 @@ var FT = (function () {
     renderAnnual();
   });
 
-  renderG2N();
-  renderN2G();
-  renderAnnual();
+  /* 초기 세율: URL(?rate=2.2 / 3.3) 우선, 없으면 날짜 기준(2027년부터 2.2%) */
+  state.rateKey = queryRateKey() || dateDefaultRateKey();
+  setRate(state.rateKey, false);
 })();
+
 </script>
 </body>
 </html>
