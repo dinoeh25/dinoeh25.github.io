@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2027년 퇴직금·퇴직연금 총정리! 💼 퇴직소득세 계산부터 청년 IRP 세액공제 15%·푸른씨앗 100인 미만 확대까지 | 블로그 | 알짜 금융 계산기</title>
+  <meta name="description" content="2027년 퇴직금·퇴직연금·퇴직소득세 총정리. 2027년 1월 1일부터 청년의 퇴직연금계좌(IRP·DC형 추가납입) 세액공제율이 소득 수준과 관계없이 12%에서 15%로 오르고(소득세법 제59조의3, 법률 제22151호, 2026. 12. 22. 공포), 생산적금융 ISA 만기자금의 연금계좌 전환 추가 세액공제가 신설됐어요. 같은 날부터 푸른씨앗(중소기업퇴직연금기금) 설정 대상도 상시 100명 미만 사업장으로 확대(법률 제21475호 부칙 제2조). 2027년 1월 18일부터 같은 환매중단펀드를 판매한 사업자 간 실물이전, 2027년 3월 중 퇴직연금형 개인투자용 국채 실물이전(금융감독원). 법정 퇴직금 공식(1일 평균임금×30일×재직일수÷365, 통상임금 하한, 정기상여금·연차수당 3/12), 퇴직금·DB·DC·IRP·푸른씨앗 차이, 디폴트옵션과 중도인출 사유, 퇴직소득세 계산(근속연수공제·환산급여공제·기본세율 6~45%)과 계산 예시, 아직 국회 심사 중인 퇴직급여법 전부개정안(사외적립 의무화 2028~2030년, 기금형 퇴직연금)을 구분해 정리했어요.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://dinoeh25.github.io/blog/2026-12-27-severance-retirement-pension-2027/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="알짜 금융 계산기">
+  <meta property="og:title" content="2027년 퇴직금·퇴직연금 총정리! 💼 퇴직소득세 계산부터 청년 IRP 세액공제 15%·푸른씨앗 100인 미만 확대까지 | 블로그 | 알짜 금융 계산기">
+  <meta property="og:description" content="2027년 퇴직금·퇴직연금·퇴직소득세 총정리. 2027년 1월 1일부터 청년의 퇴직연금계좌(IRP·DC형 추가납입) 세액공제율이 소득 수준과 관계없이 12%에서 15%로 오르고(소득세법 제59조의3, 법률 제22151호, 2026. 12. 22. 공포), 생산적금융 ISA 만기자금의 연금계좌 전환 추가 세액공제가 신설됐어요. 같은 날부터 푸른씨앗(중소기업퇴직연금기금) 설정 대상도 상시 100명 미만 사업장으로 확대(법률 제21475호 부칙 제2조). 2027년 1월 18일부터 같은 환매중단펀드를 판매한 사업자 간 실물이전, 2027년 3월 중 퇴직연금형 개인투자용 국채 실물이전(금융감독원). 법정 퇴직금 공식(1일 평균임금×30일×재직일수÷365, 통상임금 하한, 정기상여금·연차수당 3/12), 퇴직금·DB·DC·IRP·푸른씨앗 차이, 디폴트옵션과 중도인출 사유, 퇴직소득세 계산(근속연수공제·환산급여공제·기본세율 6~45%)과 계산 예시, 아직 국회 심사 중인 퇴직급여법 전부개정안(사외적립 의무화 2028~2030년, 기금형 퇴직연금)을 구분해 정리했어요.">
+  <meta property="og:url" content="https://dinoeh25.github.io/blog/2026-12-27-severance-retirement-pension-2027/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="2027년 퇴직금·퇴직연금 총정리! 💼 퇴직소득세 계산부터 청년 IRP 세액공제 15%·푸른씨앗 100인 미만 확대까지 | 블로그 | 알짜 금융 계산기">
+  <meta name="twitter:description" content="2027년 퇴직금·퇴직연금·퇴직소득세 총정리. 2027년 1월 1일부터 청년의 퇴직연금계좌(IRP·DC형 추가납입) 세액공제율이 소득 수준과 관계없이 12%에서 15%로 오르고(소득세법 제59조의3, 법률 제22151호, 2026. 12. 22. 공포), 생산적금융 ISA 만기자금의 연금계좌 전환 추가 세액공제가 신설됐어요. 같은 날부터 푸른씨앗(중소기업퇴직연금기금) 설정 대상도 상시 100명 미만 사업장으로 확대(법률 제21475호 부칙 제2조). 2027년 1월 18일부터 같은 환매중단펀드를 판매한 사업자 간 실물이전, 2027년 3월 중 퇴직연금형 개인투자용 국채 실물이전(금융감독원). 법정 퇴직금 공식(1일 평균임금×30일×재직일수÷365, 통상임금 하한, 정기상여금·연차수당 3/12), 퇴직금·DB·DC·IRP·푸른씨앗 차이, 디폴트옵션과 중도인출 사유, 퇴직소득세 계산(근속연수공제·환산급여공제·기본세율 6~45%)과 계산 예시, 아직 국회 심사 중인 퇴직급여법 전부개정안(사외적립 의무화 2028~2030년, 기금형 퇴직연금)을 구분해 정리했어요.">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3778130581679307" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-3778130581679307">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5PMNTBXB5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5PMNTBXB5');
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2027년 퇴직금·퇴직연금 총정리! 💼 퇴직소득세 계산부터 청년 IRP 세액공제 15%·푸른씨앗 100인 미만 확대까지",
+  "description": "2027년 퇴직금·퇴직연금·퇴직소득세 총정리. 2027년 1월 1일부터 청년의 퇴직연금계좌(IRP·DC형 추가납입) 세액공제율이 소득 수준과 관계없이 12%에서 15%로 오르고(소득세법 제59조의3, 법률 제22151호, 2026. 12. 22. 공포), 생산적금융 ISA 만기자금의 연금계좌 전환 추가 세액공제가 신설됐어요. 같은 날부터 푸른씨앗(중소기업퇴직연금기금) 설정 대상도 상시 100명 미만 사업장으로 확대(법률 제21475호 부칙 제2조). 2027년 1월 18일부터 같은 환매중단펀드를 판매한 사업자 간 실물이전, 2027년 3월 중 퇴직연금형 개인투자용 국채 실물이전(금융감독원). 법정 퇴직금 공식(1일 평균임금×30일×재직일수÷365, 통상임금 하한, 정기상여금·연차수당 3/12), 퇴직금·DB·DC·IRP·푸른씨앗 차이, 디폴트옵션과 중도인출 사유, 퇴직소득세 계산(근속연수공제·환산급여공제·기본세율 6~45%)과 계산 예시, 아직 국회 심사 중인 퇴직급여법 전부개정안(사외적립 의무화 2028~2030년, 기금형 퇴직연금)을 구분해 정리했어요.",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "inLanguage": "ko-KR",
+  "author": {
+    "@type": "Organization",
+    "name": "알짜 금융 계산기",
+    "url": "https://dinoeh25.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "알짜 금융 계산기",
+    "url": "https://dinoeh25.github.io/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://dinoeh25.github.io/blog/2026-12-27-severance-retirement-pension-2027/"
+  },
+  "keywords": "퇴직금, 퇴직금계산, 2027퇴직금, 퇴직소득세, 퇴직소득세계산, 퇴직연금, IRP, 개인형퇴직연금, DC형, DB형, 퇴직연금세액공제, 청년IRP, 청년퇴직연금, 연금계좌세액공제, 생산적금융ISA, 푸른씨앗, 중소기업퇴직연금기금, 퇴직연금실물이전, 환매중단펀드, 퇴직급여법전부개정, 사외적립의무화, 기금형퇴직연금, 디폴트옵션, 평균임금, 통상임금, 연금소득세",
+  "articleSection": "생활경제"
+}
+</script>
+  <style>
+    :root {
+      --bg: #f3f5fa; --card: #ffffff; --ink: #111827; --ink-2: #374151; --muted: #6b7280;
+      --line: #e5e7eb; --line-2: #d1d5db; --brand: #2563eb; --brand-dark: #1d4ed8;
+      --brand-soft: #eff6ff; --brand-softer: #f8fbff; --ok: #047857; --ok-soft: #ecfdf5;
+      --warn: #b45309; --warn-soft: #fffbeb; --plan: #6d28d9; --plan-soft: #f5f3ff;
+      --radius: 18px; --shadow: 0 1px 2px rgba(17, 24, 39, .04), 0 8px 24px rgba(17, 24, 39, .06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7; font-size: 16px; word-break: keep-all;
+    }
+    a { color: var(--brand-dark); }
+    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; }
+    .brand { font-weight: 800; font-size: 1.02rem; text-decoration: none; color: var(--ink); letter-spacing: -.01em; white-space: nowrap; }
+    .nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a { text-decoration: none; color: var(--ink-2); font-size: .86rem; font-weight: 600; padding: 6px 9px; border-radius: 9px; white-space: nowrap; }
+    .nav a:hover { background: var(--brand-soft); color: var(--brand-dark); }
+    .nav a[aria-current="page"] { background: var(--brand); color: #fff; }
+
+    .hero { padding: 28px 2px 8px; }
+    .hero h1 { margin: 0 0 8px; font-size: 1.7rem; line-height: 1.3; letter-spacing: -.02em; font-weight: 800; }
+    .hero p { margin: 0; color: var(--ink-2); font-size: .95rem; }
+    .hero .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px; font-size: .76rem; font-weight: 700;
+      color: var(--brand-dark); background: var(--brand-soft); border: 1px solid #dbeafe;
+      padding: 4px 9px; border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 22px 20px; margin: 14px 0;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 1.2rem; letter-spacing: -.015em; font-weight: 800; }
+    .card .small { font-size: .82rem; color: var(--muted); }
+
+    /* ---------- 목록 ---------- */
+    .post-list { display: grid; gap: 14px; margin: 14px 0; }
+    .post-card {
+      display: block; text-decoration: none; color: inherit; background: var(--card);
+      border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 20px 18px; transition: transform .15s, box-shadow .15s, border-color .15s;
+    }
+    .post-card:hover { border-color: #bfdbfe; transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37, 99, 235, .13); }
+    .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; font-size: .78rem; font-weight: 600; color: var(--muted); }
+    .cat-badge {
+      display: inline-block; font-size: .72rem; font-weight: 800; line-height: 1.45;
+      color: var(--brand-dark); background: var(--brand-soft); border: 1px solid #dbeafe;
+      padding: 2px 9px; border-radius: 999px;
+    }
+    .post-card h2 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.42; letter-spacing: -.01em; font-weight: 800; color: var(--ink); }
+    .post-card p { margin: 0 0 10px; font-size: .9rem; color: var(--ink-2); }
+    .post-card .go { font-size: .86rem; font-weight: 800; color: var(--brand-dark); }
+    .empty-note { text-align: center; color: var(--muted); font-size: .9rem; padding: 26px 10px; }
+
+    /* ---------- 게시글 ---------- */
+    .post-hero { padding: 26px 2px 6px; }
+    .post-hero h1 { margin: 10px 0 10px; font-size: 1.58rem; line-height: 1.38; letter-spacing: -.02em; font-weight: 800; }
+    .post-hero .lead { margin: 0; color: var(--ink-2); font-size: .95rem; }
+    .back-link { margin: 12px 0 0; font-size: .84rem; font-weight: 700; }
+    .back-link a { text-decoration: none; }
+    .back-link a:hover { text-decoration: underline; }
+
+    .post-body { padding: 24px 20px; }
+    .post-body p { margin: 13px 0; font-size: .95rem; line-height: 1.85; color: var(--ink-2); }
+    .post-body h2 { margin: 28px 0 8px; font-size: 1.13rem; line-height: 1.45; letter-spacing: -.01em; font-weight: 800; color: var(--ink); }
+    .post-body h3 { margin: 18px 0 4px; font-size: 1rem; line-height: 1.5; font-weight: 800; color: var(--ink); }
+    .post-body ul, .post-body ol { margin: 8px 0 14px; padding-left: 20px; font-size: .93rem; color: var(--ink-2); }
+    .post-body li { margin: 6px 0; line-height: 1.75; }
+    .post-body strong { color: var(--ink); }
+    .post-body a { overflow-wrap: anywhere; }
+    .post-body blockquote {
+      margin: 14px 0; padding: 10px 14px; border-left: 3px solid var(--brand);
+      background: var(--brand-softer); border-radius: 0 10px 10px 0;
+    }
+    .post-body blockquote p { margin: 0; }
+    .post-body hr { border: none; border-top: 1px solid var(--line); margin: 22px 0; }
+    .post-body code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .88em; background: #f1f5f9; padding: 1px 5px; border-radius: 5px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+    .tag {
+      display: inline-block; font-size: .74rem; font-weight: 700; line-height: 1.4;
+      color: var(--brand-dark); background: var(--brand-soft); border: 1px solid #dbeafe;
+      padding: 3px 8px; border-radius: 999px; text-decoration: none;
+    }
+
+    .source-box {
+      margin-top: 16px; padding: 12px 14px; border-radius: 12px;
+      background: var(--brand-softer); border: 1px solid #dbeafe;
+      font-size: .82rem; color: var(--ink-2);
+    }
+    .source-box b { display: block; color: var(--brand-dark); margin-bottom: 2px; }
+    .source-box ul { margin: 4px 0 0; padding-left: 18px; }
+    .source-box li { margin: 2px 0; }
+
+    .related { margin-top: 14px; }
+    .related h2 { margin: 0 0 4px; font-size: 1.1rem; letter-spacing: -.015em; font-weight: 800; }
+    .related p { margin: 0 0 10px; font-size: .84rem; color: var(--muted); }
+    .calc-list { display: grid; gap: 10px; }
+    .calc-link { display: block; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: inherit; background: #fff; }
+    .calc-link:hover { border-color: #bfdbfe; background: var(--brand-softer); }
+    .calc-link strong { display: block; font-size: .95rem; color: var(--brand-dark); }
+    .calc-link span { display: block; font-size: .82rem; color: var(--muted); margin-top: 2px; }
+
+    .ad-slot {
+      margin: 14px 0; min-height: 96px; display: flex; align-items: center; justify-content: center;
+      border: 1px dashed #cbd5e1; border-radius: 14px; background: #fff; color: #94a3b8;
+      font-size: .8rem; text-align: center; padding: 10px;
+    }
+    .callout {
+      margin-top: 14px; padding: 12px 14px; border-radius: 12px; font-size: .82rem;
+      background: var(--warn-soft); border: 1px solid #fde68a; color: #78350f;
+    }
+
+    .site-footer { padding: 22px 2px 44px; color: var(--muted); font-size: .78rem; line-height: 1.65; }
+    .site-footer strong { color: var(--ink-2); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+    .footer-links a { color: var(--ink-2); font-weight: 700; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
+    .site-footer p { margin: 6px 0 0; }
+
+    @media (max-width: 420px) {
+      .hero h1 { font-size: 1.48rem; }
+      .post-hero h1 { font-size: 1.36rem; }
+      .card, .post-body { padding: 18px 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">💰 알짜 금융 계산기</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/">홈</a>
+      <a href="/salary/">실수령액</a>
+      <a href="/jeonse-wolse/">전월세</a>
+      <a href="/freelancer-tax/">3.3% 계산기</a>
+      <a href="/severance/">퇴직금</a>
+      <a href="/unemployment/">실업급여</a>
+      <a href="/blog/" aria-current="page">블로그</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="post-hero">
+    <div class="post-meta">
+      <span class="cat-badge">생활경제</span>
+      <time datetime="2026-12-27">2026-12-27</time>
+    </div>
+    <h1>2027년 퇴직금·퇴직연금 총정리! 💼 퇴직소득세 계산부터 청년 IRP 세액공제 15%·푸른씨앗 100인 미만 확대까지</h1>
+    <p class="lead">2027년 1월 1일 이후 청년이 IRP·DC형 퇴직연금계좌에 직접 넣는 돈은 소득 수준과 관계없이 15% 세액공제를 받아요. 같은 날부터 중소기업퇴직연금기금(푸른씨앗)은 상시 100명 미만 사업장도 가입할 수 있고, 1월 18일부터는 환매중단펀드가 든 퇴직연금 계좌도 같은 펀드를 판매한 사업자끼리 실물이전이 가능해져요. 퇴직금과 퇴직소득세 계산 방식은 2027년에도 그대로예요.</p>
+    <p class="back-link"><a href="/blog/">← 블로그 전체 글 보기</a></p>
+  </section>
+
+  <article class="card post-body">
+<p>안녕하세요! 😊 12월 27일 일요일이에요. 연말이면 "내년에 퇴직하면 퇴직금이랑 세금은 어떻게 되나요?" "회사가 퇴직연금으로 바꾼다는데 뭐가 달라져요?" 같은 질문이 부쩍 많아져요 💼</p>
+<p>오늘은 <strong>2027년 퇴직금·퇴직연금·퇴직소득세</strong>를 공포된 법과 공식 발표로 한 번에 정리해 드릴게요. 핵심은 세 가지예요 🔍 <strong>청년 퇴직연금(IRP·DC) 세액공제 15%</strong>, <strong>푸른씨앗 100인 미만 확대·실물이전 확대</strong>, 그리고 <strong>퇴직금·퇴직소득세 계산 방식은 그대로</strong>예요.</p>
+<h2>📌 한눈에 보기 — 2027년 달라지는 것과 그대로인 것</h2>
+<p><strong>달라지는 것 (확정 ✅)</strong></p>
+<ul>
+<li><strong>청년의 퇴직연금계좌 세액공제</strong>: 12% → <strong>15%</strong> (소득 수준과 관계없이) — <strong>2027년 1월 1일 이후 퇴직연금계좌 납입분부터</strong> (IRP·DC형 본인 추가납입)</li>
+<li><strong>생산적금융 ISA 만기자금</strong>: 연금계좌로 옮기면 전환금액의 <strong>10%(최대 300만 원)</strong> 추가 세액공제 대상에 포함 — 2027년 1월 1일 이후 연금계좌 납입분부터</li>
+<li><strong>푸른씨앗(중소기업퇴직연금기금) 가입 대상</strong>: 2026년 7~12월 상시 50명 미만 → <strong>2027년 1월 1일부터 상시 100명 미만 사업장</strong>까지 확대</li>
+<li><strong>퇴직연금 실물이전</strong>: <strong>2027년 1월 18일</strong>부터 같은 환매중단펀드를 판매한 사업자끼리 그 펀드를 포함한 계좌 전체 실물이전 가능, <strong>2027년 3월 중</strong> 퇴직연금형 개인투자용 국채도 실물이전 가능</li>
+<li><strong>2027년 최저임금</strong>: 10,700원(월 2,236,300원) — 퇴직금의 바탕이 되는 임금 수준이 올라요</li>
+</ul>
+<p><strong>그대로인 것 (2026년과 동일)</strong></p>
+<ul>
+<li><strong>법정 퇴직금 계산</strong>: 계속근로 1년에 30일분 이상의 평균임금 (근로자퇴직급여 보장법 제8조)</li>
+<li><strong>퇴직소득세 계산 구조와 기본세율 6~45%</strong> (소득세법 제48조·제55조) — 바뀌는 조항 없음</li>
+<li><strong>연금계좌 세액공제 한도</strong>: 연금저축 600만 원, 연금저축+퇴직연금 합산 <strong>900만 원</strong></li>
+<li><strong>연금저축 공제율</strong>: 총급여 5,500만 원(종합소득 4,500만 원) 이하 15%, 초과 12%</li>
+</ul>
+<p><strong>아직 확정되지 않은 것 ⚠️ (2026년 12월 27일 기준)</strong></p>
+<ul>
+<li><strong>퇴직급여법 전부개정안</strong>(퇴직금제도 폐지·퇴직연금 일원화, 사외적립 의무화 2028~2030년, 기금형 퇴직연금): 12월 16일 발의돼 <strong>국회 심사 중</strong>이에요. 아직 통과 전이에요</li>
+<li>기능강화 방안의 나머지 과제(디폴트옵션 통보 시점을 만기 후 4주→만기 전 2주로 단축, IRP 위험자산 70% 한도 단계적 완화, 종합투자계좌(IMA)·발행어음 투자대상 추가 등): 후속 법령·시행령이 나와야 시행돼요</li>
+</ul>
+<h2>💼 ① 2027년 퇴직금 — 계산 방식은 그대로예요</h2>
+<p><strong>누가 받을 수 있나요?</strong></p>
+<ul>
+<li>4주간을 평균해 1주 소정근로시간이 <strong>15시간 이상</strong>이고 계속근로기간이 <strong>1년 이상</strong>인 근로자예요 (근로자퇴직급여 보장법 제4조·제8조)</li>
+<li>1년 미만이거나 주 15시간 미만이면 법정 퇴직금 대상은 아니에요. 다만 취업규칙·근로계약에서 더 주기로 정했다면 그 기준에 따라 받을 수 있어요</li>
+</ul>
+<p><strong>계산 공식</strong> 🧮</p>
+<ul>
+<li>퇴직금 = <strong>1일 평균임금 × 30일 × 재직일수 ÷ 365</strong></li>
+<li>1일 평균임금 = 퇴직 전 <strong>3개월 동안 지급된 임금총액 ÷ 그 기간의 총일수</strong>(달력상 날짜 수, 보통 89~92일)</li>
+<li>임금총액에는 기본급·수당에 더해 <strong>최근 1년 정기상여금 × 3/12</strong>, <strong>퇴직 전년도에 발생한 미사용 연차수당 × 3/12</strong>을 넣어요. 퇴직으로 비로소 발생한 퇴직 연도의 연차수당은 들어가지 않아요(고용노동부 행정해석)</li>
+<li><strong>통상임금 하한</strong>: 이렇게 구한 평균임금이 1일 통상임금보다 적으면 <strong>통상임금을 평균임금으로 봐요</strong> (근로기준법 제2조 제1항 제6호 단서). 1일 통상임금 = 월 통상임금 ÷ 209시간 × 8시간(주 40시간 기준)</li>
+</ul>
+<p><strong>2027년 최저임금으로 계산해 보면 (계산값)</strong></p>
+<ul>
+<li>월급 223만 6,300원(2027년 최저임금 10,700원 × 209시간), 상여·연차수당 없음, 1년 근무</li>
+<li>퇴직 전 3개월 임금총액 6,708,900원 ÷ 90~92일 = 1일 평균임금 <strong>72,923~74,543원</strong></li>
+<li>1일 통상임금 = 2,236,300원 ÷ 209 × 8 = <strong>85,600원</strong></li>
+<li>평균임금이 통상임금보다 적으니 통상임금 적용 → 퇴직금 = 85,600원 × 30일 × 365 ÷ 365 = <strong>2,568,000원</strong></li>
+</ul>
+<p><strong>받을 때 챙길 것</strong></p>
+<ul>
+<li><strong>지급 기한</strong>: 퇴직일부터 <strong>14일 이내</strong> (특별한 사정이 있으면 합의로 연장 가능), 받을 권리의 시효는 <strong>3년</strong>이에요 (법 제9조·제10조)</li>
+<li><strong>IRP로 이전</strong>: 퇴직금은 원칙적으로 근로자가 지정한 <strong>개인형퇴직연금(IRP) 계정으로 이전하는 방법</strong>으로 지급돼요(법 제9조 제2항, 55세 이후 퇴직 등 예외). IRP로 받으면 당장 세금을 떼지 않고 나중에 찾을 때 과세하는 <strong>과세이연</strong>이 돼요</li>
+<li><strong>중간정산 사유</strong>(시행령 제3조): 무주택자의 주택구입, 무주택자의 전세금·보증금(한 사업장 근무 중 1회), 6개월 이상 요양이 필요한 본인·배우자·부양가족의 의료비(연간 임금총액의 12.5% 초과), 파산·개인회생(5년 이내), 정년연장·임금삭감, 근로시간 단축, 재난 피해 등</li>
+</ul>
+<blockquote><p>2027년에 퇴직금 대상이나 계산식을 바꾸는 개정은 없어요. 근로자퇴직급여 보장법의 최근 개정(법률 제21475호, 2026년 7월 1일 시행·제43·44조는 9월 18일 시행)은 푸른씨앗 가입 대상 확대 등이 중심이고, 제4조·제8조는 그대로예요. 2027년 1월 1일부터 적용되는 부분은 푸른씨앗 대상 100명 미만 확대예요.</p></blockquote>
+<h2>🏦 ② 퇴직금·DB·DC·IRP·푸른씨앗 — 내 퇴직금은 어디에 쌓이나요?</h2>
+<ul>
+<li><strong>퇴직금</strong>: 회사가 퇴직할 때 직접 지급(사외적립 의무 없음) — 1년에 30일분 이상 평균임금</li>
+<li><strong>확정급여형(DB)</strong>: 회사가 부담·운용(사외적립) — 퇴직할 때 1년에 30일분 이상 평균임금</li>
+<li><strong>확정기여형(DC)</strong>: 회사가 부담금을 낼 뿐, 운용은 근로자가 — 부담금 ± 운용손익</li>
+<li><strong>개인형퇴직연금(IRP)</strong>: 퇴직금·DC 적립금을 넘겨받는 계좌, 본인 추가납입 가능 — 납입액 ± 운용손익</li>
+<li><strong>푸른씨앗(중소기업퇴직연금기금)</strong>: 근로복지공단이 운영하는 공동기금 — 부담금 ± 운용손익</li>
+</ul>
+<ul>
+<li><strong>퇴직금제도</strong>는 회사가 퇴직할 때 한꺼번에 주는 방식이라, 회사가 어려워지면 떼일 위험이 있어요. 고용노동부에 따르면 2025년 임금체불액 가운데 퇴직금이 <strong>41.1%(8,229억 원)</strong>였어요</li>
+<li><strong>DB형</strong>은 회사가 운용하고 퇴직할 때 1년에 30일분 이상 평균임금을 지급해요(법 제15조). 근로자가 운용을 바꿀 수 없고 <strong>중도인출도 안 돼요</strong></li>
+<li><strong>DC형</strong>은 회사가 가입자의 <strong>연간 임금총액의 1/12 이상</strong>을 부담금으로 내고(법 제20조 제1항), 근로자가 적립금을 직접 운용해요. 수익과 손실은 가입자 몫이고, 본인이 추가로 넣는 돈은 세액공제 대상이에요</li>
+<li><strong>IRP</strong>는 퇴직금·DC 적립금을 넘겨받는 계좌이고, 퇴직급여를 받은 사람·DB·DC·푸른씨앗 가입자·자영업자 등 대통령령으로 정하는 사람이 본인 명의로 만들 수 있어요(법 제24조 제2항). 55세 이후 <strong>연금</strong>(5년 이상) 또는 일시금으로 받아요</li>
+<li><strong>푸른씨앗</strong>은 2026년 7월 1일~12월 31일까지는 상시 <strong>50명 미만</strong> 사업장이 설정할 수 있었고, <strong>2027년 1월 1일부터는 상시 100명 미만</strong> 사업장까지 넓어져요(법률 제21475호 부칙 제2조). 설정은 의무가 아니라 근로자대표의 동의·의견청취를 거쳐 근로복지공단과 계약하는 방식이고, 사용자는 연간 임금총액의 1/12 이상을 부담금으로 내요. 2022년 9월 도입 이후 가입자 약 16만 명·적립금 약 1.5조 원 규모로 커졌고, 수익률은 2023년 6.97%, 2024년 6.52%, 2025년 8.67%였어요(고용노동부 2026년 3월 25일). 자영업자 등 일하는 사람이면 누구나 <strong>가입자부담금계정</strong>에 가입할 수 있는 근거도 마련됐어요</li>
+</ul>
+<p><strong>디폴트옵션(사전지정운용제도) 🔄</strong></p>
+<ul>
+<li>DC형·IRP 가입자가 운용 지시를 하지 않으면, 가입했을 때 또는 직접 정한 운용방법 기간이 끝난 뒤 <strong>4주</strong>가 지났을 때 통지를 받고, 통지를 받은 뒤 <strong>2주</strong> 안에 고르지 않으면 미리 지정해 둔 방법으로 운용돼요(법 제21조의3, IRP는 제24조 제4항에서 준용)</li>
+<li>디폴트옵션으로 운용 중이어도 <strong>언제든 직접 운용방법을 고를 수 있어요</strong></li>
+</ul>
+<p><strong>중도인출 사유 💸</strong> (DC형: 법 제22조·시행령 제14조, IRP: 시행령 제18조)</p>
+<ul>
+<li>무주택자가 본인 명의로 주택을 구입하는 경우</li>
+<li>무주택자가 전세금·보증금을 부담하는 경우(하나의 사업에 근무하는 동안 1회)</li>
+<li>본인·배우자·부양가족이 <strong>6개월 이상 요양</strong>이 필요한 질병·부상의 의료비를 부담하는 경우(DC형은 연간 임금총액의 12.5% 초과)</li>
+<li>5년 이내에 파산선고·개인회생절차개시 결정을 받은 경우</li>
+<li>재난으로 피해를 입은 경우, 담보대출 원리금 상환 등</li>
+<li>⚠️ "6개월 이상 무직"이나 단순 이직은 법정 중도인출 사유가 아니에요</li>
+</ul>
+<p><strong>연금으로 받으면 세금이 낮아져요</strong></p>
+<ul>
+<li>IRP 등에 옮긴 퇴직금(이연퇴직소득)을 연금으로 받으면 퇴직소득세의 <strong>70%</strong>(연금수령 10년 이내), <strong>60%</strong>(10년 초과~20년 이하), <strong>50%</strong>(20년 초과)만 내요(2026년 1월 1일 이후 연금수령분부터)</li>
+<li>세액공제 받은 납입액·운용수익을 연금으로 받으면 나이별 <strong>5%(70세 미만)·4%(70~80세 미만)·3%(80세 이상)</strong> 연금소득세(지방소득세 포함 5.5%·4.4%·3.3%), 사적연금 합계가 연 <strong>1,500만 원 이하</strong>이면 분리과세로 끝나요 (국세청)</li>
+</ul>
+<h2>🧾 ③ 2027년 퇴직소득세 — 계산 구조 그대로, 예시로 보기</h2>
+<p>퇴직소득세는 오랜 근무에 대한 퇴직금에 높은 세율이 한꺼번에 붙지 않도록 <strong>근속연수로 나눠 계산하는 방식(연분연승)</strong>을 써요 🧮</p>
+<ol>
+<li><strong>퇴직소득금액 − 근속연수공제</strong> = A</li>
+<li><strong>환산급여</strong> = A ÷ 근속연수 × 12</li>
+<li><strong>퇴직소득 과세표준</strong> = 환산급여 − 환산급여공제</li>
+<li><strong>환산산출세액</strong> = 과세표준 × 기본세율(− 누진공제)</li>
+<li><strong>퇴직소득 산출세액</strong> = 환산산출세액 ÷ 12 × 근속연수 (10원 미만 절사)</li>
+<li><strong>지방소득세</strong> = 산출세액 × 10% (10원 미만 절사)</li>
+</ol>
+<p>*근속연수는 1년 미만이면 1년으로, 1개월 미만이면 1개월로 봐요(소득세법 제48조 제1항).*</p>
+<p><strong>근속연수공제</strong> (소득세법 제48조 제1항 제1호)</p>
+<ul>
+<li>5년 이하: 100만 원 × 근속연수</li>
+<li>5년 초과 10년 이하: 500만 원 + 200만 원 × (근속연수 − 5)</li>
+<li>10년 초과 20년 이하: 1,500만 원 + 250만 원 × (근속연수 − 10)</li>
+<li>20년 초과: 4,000만 원 + 300만 원 × (근속연수 − 20)</li>
+</ul>
+<p><strong>환산급여공제</strong> (소득세법 제48조 제1항 제2호)</p>
+<ul>
+<li>800만 원 이하: 환산급여의 100%</li>
+<li>800만 원 초과 7,000만 원 이하: 800만 원 + 초과분의 60%</li>
+<li>7,000만 원 초과 1억 원 이하: 4,520만 원 + 초과분의 55%</li>
+<li>1억 원 초과 3억 원 이하: 6,170만 원 + 초과분의 45%</li>
+<li>3억 원 초과: 1억 5,170만 원 + 초과분의 35%</li>
+</ul>
+<p><strong>기본세율</strong> (2027년에도 그대로, 소득세법 제55조 제1항)</p>
+<ul>
+<li>1,400만 원 이하 6% / 5,000만 원 이하 15%(누진공제 126만 원) / 8,800만 원 이하 24%(576만 원) / 1억 5,000만 원 이하 35%(1,544만 원) / 3억 원 이하 38%(1,994만 원) / 5억 원 이하 40%(2,594만 원) / 10억 원 이하 42%(3,594만 원) / 10억 원 초과 45%(6,594만 원)</li>
+</ul>
+<p><strong>예시 1 — 근속 10년, 퇴직금 5,000만 원 (계산값)</strong></p>
+<ul>
+<li>근속연수공제 1,500만 원(500만 + 200만×5) → 환산급여 (5,000만 − 1,500만) ÷ 10 × 12 = <strong>4,200만 원</strong></li>
+<li>환산급여공제 2,840만 원(800만 + 3,400만×60%) → 과세표준 <strong>1,360만 원</strong> → 6% → 환산산출세액 81만 6,000원</li>
+<li>산출세액 81.6만 ÷ 12 × 10 = <strong>68만 원</strong>, 지방소득세 6만 8,000원 → <strong>합계 74만 8,000원</strong> (퇴직금의 약 1.5%)</li>
+</ul>
+<p><strong>예시 2 — 근속 20년, 퇴직금 1억 원 (계산값)</strong></p>
+<ul>
+<li>근속연수공제 4,000만 원 → 환산급여 (1억 − 4,000만) ÷ 20 × 12 = <strong>3,600만 원</strong></li>
+<li>환산급여공제 2,480만 원 → 과세표준 <strong>1,120만 원</strong> → 6% → 환산산출세액 67만 2,000원</li>
+<li>산출세액 67.2만 ÷ 12 × 20 = <strong>112만 원</strong>, 지방소득세 11만 2,000원 → <strong>합계 123만 2,000원</strong> (약 1.2%)</li>
+</ul>
+<p><strong>예시 3 — 근속 3년, 퇴직금 3,000만 원 (계산값)</strong></p>
+<ul>
+<li>근속연수공제 300만 원 → 환산급여 (3,000만 − 300만) ÷ 3 × 12 = <strong>1억 800만 원</strong></li>
+<li>환산급여공제 6,530만 원 → 과세표준 <strong>4,270만 원</strong> → 15% 구간, 4,270만×15% − 126만 = 환산산출세액 514만 5,000원</li>
+<li>산출세액 514.5만 ÷ 12 × 3 = <strong>128만 6,250원</strong>, 지방소득세 12만 8,620원 → <strong>합계 141만 4,870원</strong> (약 4.7%)</li>
+</ul>
+<blockquote><p>위 예시는 퇴직금 전액을 과세대상 퇴직소득으로 단순 적용한 계산값이에요. 비과세 소득, 중간정산, 퇴직연금 과세이연·기납부세액 등은 반영하지 않았으니 실제 세액은 회사가 발급하는 <strong>퇴직소득 원천징수영수증</strong>에서 확인해 주세요.</p></blockquote>
+<h2>💰 ④ 2027년 1월 1일부터 — 청년 퇴직연금계좌 세액공제 15%</h2>
+<p><strong>무엇이 바뀌나요?</strong> 🎉</p>
+<ul>
+<li>소득세법 제59조의3 제1항 개정 (법률 제22151호, <strong>2026년 12월 22일 공포</strong>, 2027년 1월 1일 시행)</li>
+<li><strong>종합소득이 있는 대통령령으로 정하는 청년</strong>이 <strong>퇴직연금계좌</strong>(IRP, DC형 본인 추가납입)에 납입한 금액 → 소득 수준과 관계없이 <strong>15%</strong> 세액공제</li>
+<li>적용 시점: <strong>2027년 1월 1일 이후 퇴직연금계좌에 납입하는 경우부터</strong> (같은 법 부칙 제10조 제1항). 2026년에 넣은 돈(2026년 귀속 연말정산)은 종전 기준이에요</li>
+</ul>
+<p><strong>청년은 누구?</strong> 🧐</p>
+<ul>
+<li>법 조문에 "대통령령으로 정하는 청년"으로 돼 있어 <strong>나이와 판정 기준일은 시행령</strong>에서 정해요. 2026년 12월 27일 기준 시행령은 아직 공개 전이에요</li>
+<li>정부 「2026년 세제개편안」 문답자료는 청년을 <strong>만 15~34세</strong>에 <strong>군 복무기간(최대 6년)</strong>을 더한 사람으로 설명했어요. 경계 나이에 있다면 시행령과 국세청 안내를 한 번 더 확인해 주세요</li>
+</ul>
+<p><strong>한도와 공제율은 이렇게 돼요</strong></p>
+<ul>
+<li>공제 한도는 그대로: <strong>연금저축 600만 원</strong>, 연금저축+퇴직연금 합산 <strong>900만 원</strong></li>
+<li>연금저축계좌 납입분은 이번 개정 대상이 아니에요 → 종전대로 총급여 5,500만 원(종합소득 4,500만 원) 이하 15%, 초과 12%</li>
+<li>총급여 5,500만 원 이하 청년은 이미 15%를 받고 있어 달라지는 게 없고, <strong>총급여 5,500만 원을 넘는 청년이 퇴직연금계좌에 넣으면 12% → 15%</strong>로 오르는 거예요</li>
+</ul>
+<p><strong>얼마나 달라지나요? (총급여 6,000만 원인 청년, 지방소득세 포함 계산값)</strong></p>
+<ul>
+<li>IRP에 <strong>300만 원</strong>: 36만 원 → <strong>45만 원</strong> (+9만 원, 지방세 포함 39만 6,000원 → 49만 5,000원)</li>
+<li>IRP에 <strong>900만 원</strong>: 108만 원 → <strong>135만 원</strong> (+27만 원, 지방세 포함 118만 8,000원 → <strong>148만 5,000원</strong>)</li>
+<li>연금저축 600만 원 + IRP 300만 원으로 나누면: 72만 + 45만 = 117만 원(지방세 포함 128만 7,000원) → IRP 한 계좌로 900만 원을 채우는 쪽이 <strong>19만 8,000원</strong> 더 유리해요</li>
+<li>단, IRP는 중도인출 사유가 좁으니 당장 쓸 돈은 넣지 않는 게 좋아요</li>
+</ul>
+<p><strong>생산적금융 ISA 만기자금도 챙기세요</strong> 💡</p>
+<ul>
+<li>생산적금융 ISA(조세특례제한법 제91조의29) 만기자금을 연금계좌로 옮겨도 <strong>전환금액의 10%(최대 300만 원)</strong> 추가 세액공제 대상에 들어요. 기존 ISA 전환분과 합산해 300만 원까지이고, 직전 2개 과세기간에 받은 금액은 차감해요(소득세법 제59조의3 제3·4항, 2027년 1월 1일 이후 연금계좌 납입분부터)</li>
+</ul>
+<blockquote><p>세액공제 대상은 <strong>본인이 직접 납입한 돈</strong>이에요. 회사가 넣어 주는 DC형 부담금, 다른 계좌에서 옮겨 온 퇴직금, 과세가 이연된 퇴직소득은 세액공제 대상 납입액에 들어가지 않아요.</p></blockquote>
+<h2>🏢 ⑤ 2027년 1월 1일·18일·3월 — 퇴직연금 제도 변화</h2>
+<p><strong>① 푸른씨앗, 100명 미만 사업장까지 (2027년 1월 1일) 🏢</strong></p>
+<ul>
+<li>근로자퇴직급여 보장법 개정(법률 제21475호) 부칙 제2조에 따라, 2027년 1월 1일부터 상시 <strong>100명 미만</strong> 사업장이 푸른씨앗을 설정할 수 있어요</li>
+<li>설정은 <strong>선택</strong>(의무 아님)이고, 가입 대상은 상시 100명 미만 사업이에요. 일하는 사람이면 누구나 가입자부담금계정에 가입할 수 있어요</li>
+</ul>
+<p><strong>② 퇴직연금 실물이전 확대 (2027년 1월 18일·3월) 🔁</strong></p>
+<ul>
+<li>실물이전은 갖고 있는 예금·펀드·ETF를 팔지 않고 같은 제도(DB↔DB, DC↔DC, IRP↔IRP) 안에서 사업자만 바꾸는 제도예요. 2024년 10월 31일 도입 이후 <strong>2026년 9월 말까지 18조 4,448억 원(30만 1,379건)</strong>이 옮겨졌어요(금융감독원)</li>
+<li>그동안 환매중단펀드(러시아 펀드 등)가 계좌에 조금이라도 있으면 계좌 전체를 옮길 수 없었는데, <strong>2027년 1월 18일</strong>부터 <strong>같은 환매중단펀드를 판매한 사업자끼리</strong> 그 펀드를 포함한 계좌 전체를 실물이전할 수 있어요</li>
+<li>2026년 9월 말 기준 대상은 <strong>5,092명</strong>(DC 1,256명·IRP 3,836명), 이들의 전체 적립금 7,835억 원 가운데 환매중단펀드 평가액은 128억 원(1.63%)이었어요</li>
+<li>이번 조치는 <strong>계좌를 옮기는 길</strong>을 여는 것이지, 환매 재개나 손실 보상을 정한 것은 아니에요</li>
+<li><strong>2027년 3월 중</strong>에는 2026년 9월 도입한 <strong>퇴직연금형 개인투자용 국채</strong>도 같은 상품을 취급하는 사업자끼리 실물이전할 수 있어요</li>
+<li>금융감독원은 <strong>2027년 상반기</strong>를 목표로 <strong>DC형에서 다른 금융회사 IRP로</strong> 실물이전하는 방안도 추진 중이에요(아직 시행 전)</li>
+</ul>
+<p><strong>③ 2027년 정부 예산 지원 💵</strong></p>
+<ul>
+<li>고용노동부는 2026년 10월 29일 방안에서 2027년 정부안에 자율적 우선 도입 사업장에 대한 <strong>적립금 매칭지원 60억 원</strong>, <strong>경영자금 융자비용 보전 62억 원</strong>을 신규 편성했다고 밝혔어요</li>
+</ul>
+<h2>🏛️ ⑥ "퇴직연금 의무화" 2027년에 바로 되나요? — 아직 국회 심사 중</h2>
+<p><strong>정부가 추진하는 것 (2026년 10월 29일 「퇴직연금 기능강화 방안」)</strong></p>
+<ul>
+<li>2026년 10월 29일 관계부처 합동으로 발표한 방안은 ① 전 사업장 퇴직급여 사외적립 단계적 의무화 ② 연금수령 촉진 ③ 기금형 퇴직연금 활성화 ④ 계약형 퇴직연금 제도개선을 담았어요</li>
+<li>연내 「근로자퇴직급여 보장법」 개정안이 통과되면 <strong>1년의 준비기간</strong>을 두고 <strong>2028년 100인 이상, 2029년 10~99인, 2030년 10인 미만</strong> 사업장 순으로 사외적립을 의무화하겠다는 계획이에요. 의무는 각 단계 시행 시점 이후의 계속근로기간부터 적용돼요</li>
+<li>국회에 제출된 개정안은 <strong>2026년 12월 16일 최기상 의원 대표발의</strong>한 「근로자퇴직급여 보장법 전부개정안」(의안번호 2224028, 21인 발의)이에요</li>
+<li>퇴직금제도를 폐지하고 <strong>퇴직연금으로 일원화</strong>, 사외적립 의무화는 2028년 1월 1일(상시 100명 이상)·2029년 1월 1일(10명 이상 100명 미만)·2030년 1월 1일(10명 미만)</li>
+<li>의무화 전 근로기간에 대한 퇴직금은 퇴직할 때 지급받을 수 있어요</li>
+<li>상시 300명 이하 사업장이 기한 안에 제도를 설정하지 않으면 <strong>푸른씨앗을 설정한 것으로 간주</strong>해요</li>
+<li><strong>기금형 퇴직연금</strong> 도입: 전문 수탁법인이 여러 가입자의 적립금을 모아 운용하는 방식으로, 금융기관개방형·연합형·공공기관개방형 세 유형이에요. DC형·IRP에 적용되고, 기존 계약형과 함께 고를 수 있어요</li>
+<li>수탁법인에 <strong>가입자 이익 최우선의 수탁자책임</strong>과 손해배상책임, 운영위험준비금 적립, 성과평가·공시 의무를 부과해요</li>
+<li>퇴직급여를 <strong>일시금으로 받으려면 가입자가 미리 명확하게 의사를 밝혀야</strong> 하고, 사업자는 급여 종류를 고르기 전에 수령 방법 등을 안내해야 해요</li>
+<li>부칙상 시행일은 <strong>공포 후 12개월이 지난 날</strong>이에요</li>
+</ul>
+<p><strong>지금 상태 (2026년 12월 27일 기준)</strong> ⏳</p>
+<ul>
+<li>12월 17일 기후에너지환경노동위원회에 회부됐고, 국회 입법예고(12월 21일~30일)와 12월 23일 입법 토론회가 열렸어요. 아직 <strong>본회의 통과 전</strong>이에요</li>
+<li>그래서 <strong>2027년 1월 1일부터 당장 퇴직금제도가 없어지거나 퇴직연금 가입이 의무가 되는 것은 아니에요</strong>. 통과되면 2027년이 준비기간이 되고 2028년부터 단계적으로 시행돼요</li>
+</ul>
+<p><strong>기능강화 방안의 나머지 과제 (법·시행령 마련 후) 🔧</strong></p>
+<ul>
+<li>디폴트옵션: 적용 통보 시점을 기존 "상품 만기 후 4주"에서 "만기 전 2주"로 앞당기고, 상품 평가를 수익률·위험조정 성과 중심으로 재편해 질 낮은 상품을 퇴출</li>
+<li>IRP 위험자산 투자한도(현재 70%)를 단계적으로 완화하고, 종합투자계좌(IMA)·발행어음을 DC·IRP 투자대상에 추가</li>
+<li>DB형 적립금운용계획서(IPS) 공시, 연금-일시금 비교정보 사전 제공 의무화, 일시금 수령 의사를 내지 않으면 연금으로 지급</li>
+<li>중소기업퇴직연금기금 가입 대상을 2028년 1월 300인까지 확대, 중도인출 대신 활용할 담보대출 상품 출시</li>
+</ul>
+<h2>⚠️ 헷갈리기 쉬운 것 — 꼭 확인하세요</h2>
+<p><strong>① "2027년부터 퇴직금제도가 없어진다" — 아직 아닙니다</strong></p>
+<ul>
+<li>전부개정안은 2026년 12월 27일 기준 국회 심사 중이에요. 통과돼도 공포 후 12개월이 지나 시행되고, 2028년부터 사업장 규모별로 단계 적용돼요</li>
+</ul>
+<p><strong>② "2027년부터 회사가 퇴직연금에 의무 가입한다" — 아니에요</strong></p>
+<ul>
+<li>현행 의무는 퇴직급여제도(퇴직금 포함) 가운데 하나를 설정하는 것이에요. 2027년 1월 1일부터는 푸른씨앗을 상시 100명 미만 사업장도 <strong>선택해서</strong> 설정할 수 있게 되는 것뿐이에요</li>
+</ul>
+<p><strong>③ "청년 15%는 연금저축에도 적용된다" — 아니에요</strong></p>
+<ul>
+<li>15%는 <strong>퇴직연금계좌(IRP·DC형 본인 추가납입)</strong> 납입분에만 적용돼요. 연금저축계좌는 종전처럼 총급여 5,500만 원 기준 15%/12%예요</li>
+</ul>
+<p><strong>④ "퇴직소득세 계산이 2027년에 바뀐다" — 아니에요</strong></p>
+<ul>
+<li>소득세법 제48조(퇴직소득공제)·제55조(세율)와 기본세율 6~45%는 2026년 12월 22일 공포된 개정법에서도 바뀌지 않았어요</li>
+</ul>
+<p><strong>⑤ "IRP는 6개월 이상 무직이면 중도인출된다" — 아니에요</strong></p>
+<ul>
+<li>법정 중도인출 사유는 무주택 주택구입·전세보증금, 6개월 이상 요양 의료비, 파산·개인회생, 재난 피해, 담보대출 상환 등이에요. 무직·이직은 해당하지 않아요</li>
+</ul>
+<p><strong>⑥ "퇴직금은 1년 미만으로 일해도 받는다" — 법정 기준은 아닙니다</strong></p>
+<ul>
+<li>법정 대상은 주 15시간 이상·계속근로 1년 이상이에요. 그보다 짧게 일했다면 회사 취업규칙·근로계약을 확인해 보세요</li>
+</ul>
+<h2>✅ 마무리 체크리스트</h2>
+<ul>
+<li><strong>청년 퇴직연금 세액공제</strong>: 2027년 1월 1일 이후 퇴직연금계좌(IRP·DC 추가납입) 납입분부터 소득 무관 <strong>15%</strong> — 한도는 연금저축 600만·합산 900만 원 그대로</li>
+<li><strong>청년 기준</strong>: 시행령 확인(정부안 15~34세+군 복무 최대 6년). 총급여 5,500만 원 넘는 청년은 1월 납입분부터 새 공제율이 적용돼요</li>
+<li><strong>생산적금융 ISA 만기자금</strong>: 연금계좌로 옮기면 전환금액 10%(최대 300만 원) 추가 세액공제</li>
+<li><strong>푸른씨앗</strong>: 2027년 1월 1일부터 상시 100명 미만 사업장도 설정 가능(의무 아님)</li>
+<li><strong>실물이전</strong>: 1월 18일부터 같은 환매중단펀드 판매 사업자끼리 계좌 전체 이전, 3월 중 퇴직연금형 개인투자용 국채</li>
+<li><strong>퇴직금</strong>: 1일 평균임금 × 30일 × 재직일수 ÷ 365, 통상임금 하한, 정기상여금·연차수당 3/12 — 2027년에도 그대로</li>
+<li><strong>퇴직소득세</strong>: 근속연수공제·환산급여공제·기본세율 6~45% 그대로, IRP로 받으면 과세이연·연금수령 시 감면</li>
+<li><strong>퇴직연금 의무화</strong>: 전부개정안 국회 심사 중(2026년 12월 27일 기준) — 2027년은 준비기간이 될 수 있어요</li>
+<li><strong>확인처</strong>: 고용노동부 고객센터(1350), 국세청 상담센터(국번 없이 126), 금융감독원(1332)</li>
+</ul>
+<p>👉 퇴직금과 퇴직소득세가 궁금하다면 사이트의 <a href="/severance/">퇴직금·퇴직소득세 계산기</a>로 입사일·퇴사일, 최근 3개월 급여, 상여금·연차수당을 넣어 법정 퇴직금과 퇴직소득세를 간이로 계산해 볼 수 있어요 💼</p>
+<p>👉 재직 중이라면 <a href="/salary/">2026~2027 연봉·월급 실수령액 계산기</a>로 월 실수령액을 먼저 확인해 보세요.</p>
+<p>이 글은 2026년 12월 27일 오전 기준으로 소득세법(법률 제22151호)·근로자퇴직급여 보장법(법률 제21475호)과 시행령, 고용노동부·금융감독원·재정경제부 보도자료, 국회 의안정보를 직접 확인해 정리했어요. 청년의 나이 기준·시행령 사항과 국회 심사 중인 전부개정안의 진행 상황은 바뀔 수 있으니 납입이나 퇴직 전에 한 번 더 확인해 주세요 💛</p>
+<div class="tags" aria-label="태그"><span class="tag">#퇴직금</span><span class="tag">#퇴직금계산</span><span class="tag">#2027퇴직금</span><span class="tag">#퇴직소득세</span><span class="tag">#퇴직소득세계산</span><span class="tag">#퇴직연금</span><span class="tag">#IRP</span><span class="tag">#개인형퇴직연금</span><span class="tag">#DC형</span><span class="tag">#DB형</span><span class="tag">#퇴직연금세액공제</span><span class="tag">#청년IRP</span><span class="tag">#청년퇴직연금</span><span class="tag">#연금계좌세액공제</span><span class="tag">#생산적금융ISA</span><span class="tag">#푸른씨앗</span><span class="tag">#중소기업퇴직연금기금</span><span class="tag">#퇴직연금실물이전</span><span class="tag">#환매중단펀드</span><span class="tag">#퇴직급여법전부개정</span><span class="tag">#사외적립의무화</span><span class="tag">#기금형퇴직연금</span><span class="tag">#디폴트옵션</span><span class="tag">#평균임금</span><span class="tag">#통상임금</span><span class="tag">#연금소득세</span></div>
+<div class="source-box"><b>참고한 공식 자료</b>이 글은 2026-12-27 기준으로 확인한 내용을 정리했어요.<ul><li>근로기준법 제2조(평균임금·통상임금) — 국가법령정보센터</li><li>근로자퇴직급여 보장법 [시행 2026. 9. 18.] [법률 제21475호, 2026. 3. 17., 일부개정] 제4조·제8조·제9조·제10조·제15조·제20조·제21조의3·제22조·제24조·부칙 제1조·제2조 — 국가법령정보센터</li><li>근로자퇴직급여 보장법 시행령 제2조·제3조·제14조·제18조(2026. 12. 27. 확인) — 국가법령정보센터</li><li>소득세법 [시행 2027. 1. 1.] [법률 제22151호, 2026. 12. 22., 일부개정] 제48조·제55조·제59조의3·부칙 제1조·제10조 — 국가법령정보센터</li><li>국회 의안정보 「근로자퇴직급여 보장법 전부개정법률안」 의안번호 2224028 (2026. 12. 16. 최기상 의원 등 21인 발의, 12. 17. 기후에너지환경노동위원회 회부, 입법예고 12. 21.~12. 30.) — 국회입법예고·열린국회정보</li><li>고용노동부 보도자료 「퇴직연금 기능강화를 위한 노사정 합의로 노동자의 든든한 노후소득 보장체계 구축」(2026. 10. 29., 관계부처 합동) — 퇴직급여 사외적립 단계적 의무화, 기금형 퇴직연금, 디폴트옵션·IRP 위험자산 한도 등</li><li>고용노동부 보도자료 「100인 미만 사업장으로 가입 대상 확대 등 제2기 중소기업퇴직연금기금을 준비합니다」(2026. 3. 25.) — 푸른씨앗 2027. 1. 1.부터 100인 미만, 가입자 약 16만 명·적립금 약 1.5조 원·2025년 수익률 8.67%</li><li>고용노동부 보도자료 「15년만의 퇴직급여법 전부개정 추진, 적립은 든든하게, 노동자의 선택은 더 넓게」(2026. 12. 23.) 및 최기상 의원-고용노동부 공동 입법토론회(2026. 12. 23.)</li><li>금융감독원 보도자료 「환매중단펀드를 보유한 퇴직연금 계좌도 실물이전이 가능해집니다」(2026. 11. 25.) — 2027. 1. 18. 시행 예정, 2027. 3월 내 퇴직연금형 개인투자용 국채, 실물이전 이용실적(2024. 10.~2026. 9.)</li><li>재정경제부 「2026년 세제개편안」 문답자료·상세본(2026. 8. 3.) — 청년 15~34세+군 복무기간(최대 6년), IRP 15% 사례</li><li>한국공인회계사회 「2027 달라지는 세금제도」 — 청년의 퇴직연금(IRP) 납입 세액공제율 15%, 생산적금융 ISA 만기자금 전환 추가 세액공제</li><li>국세청 「연금소득 원천징수방법」(연금소득세율 5%·4%·3%, 종신계약 3%, 이연퇴직소득 연금수령 70%·60%·50%) — 2026. 12. 확인</li><li>고용노동부 고시 제2026-60호(2027년 최저임금 10,700원, 월 2,236,300원·209시간 기준)</li><li>연합뉴스·파이낸셜뉴스·머니투데이·뉴스1·한국일보·이투데이·뉴스핌 교차 확인</li></ul></div>
+  </article>
+
+  <div class="ad-slot" id="ad-bottom" aria-label="광고 영역">
+    <span class="ad-placeholder">광고 자리 · 블로그 글 하단</span>
+  </div>
+
+  <section class="card related" aria-labelledby="related-title">
+    <h2 id="related-title">함께 쓰면 좋은 계산기</h2>
+    <p>알짜 금융 계산기의 무료 생활 금융 계산기예요. 로그인 없이 바로 써 볼 수 있어요.</p>
+    <div class="calc-list"><a class="calc-link" href="/severance/"><strong>💼 퇴직금·퇴직소득세 계산기</strong><span>평균임금과 법정 퇴직금, 통상임금 하한, 퇴직소득세를 간이 추정해 보세요.</span></a><a class="calc-link" href="/salary/"><strong>💵 2026~2027 연봉·월급 실수령액 계산기</strong><span>4대보험과 근로소득세를 뺀 월 예상 실수령액을 바로 계산해 보세요.</span></a></div>
+  </section>
+
+  <div class="ad-slot" id="ad-related" aria-label="광고 영역">
+    <span class="ad-placeholder">광고 자리 · 관련 콘텐츠 하단</span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="/blog/">블로그</a>
+      <a href="/about.html">사이트 소개</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="mailto:dinoeh25@gmail.com">문의</a>
+      <a href="/salary/">실수령액 계산기</a>
+      <a href="/jeonse-wolse/">전월세 계산기</a>
+      <a href="/freelancer-tax/">프리랜서 3.3% 계산기</a>
+      <a href="/severance/">퇴직금 계산기</a>
+      <a href="/unemployment/">실업급여 계산기</a>
+    </div>
+    <p><strong>면책 안내</strong> — 블로그 글은 공개된 공식 발표·보도자료 등을 바탕으로 정리한 참고용 정보이며, 법적·세무적·금융 자문이 아닙니다. 실제 조건과 금액은 관련 기관의 공식 안내를 확인하세요.</p>
+    <p>© 2026 알짜 금융 계산기 · <a href="#top">맨 위로 ↑</a></p>
+  </footer>
+</main>
+
+</body>
+</html>
